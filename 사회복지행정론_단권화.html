@@ -1,0 +1,4235 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>사회복지행정론 단권화 | 2·3·4–5·6–7주차 완결판</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f2ec;
+  --paper:#fffdf8;
+  --ink:#1a1a1a;
+  --ink-soft:#3d3d3d;
+  --muted:#6b6b6b;
+  --line:#d9d2c4;
+  --line-soft:#ebe5d8;
+  --accent:#8b2e2e;
+  --accent-soft:#f1e3e0;
+  --gold:#a07c2e;
+  --gold-soft:#f4ecd8;
+  --blue:#2e4f8b;
+  --blue-soft:#e3e9f4;
+  --green:#3d6b4a;
+  --green-soft:#e3ede5;
+  --yellow-hl:#fff2a8;
+  --sidebar-w:280px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Pretendard Variable', 'Pretendard',-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:16.5px;
+  letter-spacing:-0.01em;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  text-rendering:optimizeLegibility;
+}
+.app{display:flex;min-height:100vh}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+  width:var(--sidebar-w);
+  background:#1a1a1a;
+  color:#e8e4db;
+  padding:32px 24px;
+  position:sticky;
+  top:0;
+  height:100vh;
+  overflow-y:auto;
+  flex-shrink:0;
+  border-right:1px solid #000;
+}
+.sidebar::-webkit-scrollbar{width:6px}
+.sidebar::-webkit-scrollbar-thumb{background:#444;border-radius:3px}
+.brand{
+  font-family:'Noto Serif KR', serif;
+  font-size:22px;
+  font-weight:700;
+  letter-spacing:-0.02em;
+  margin-bottom:4px;
+  color:#fff;
+}
+.brand-sub{
+  font-size:11px;
+  color:#999;
+  letter-spacing:0.15em;
+  text-transform:uppercase;
+  margin-bottom:28px;
+  border-bottom:1px solid #333;
+  padding-bottom:20px;
+}
+.nav-week{
+  font-size:11px;
+  letter-spacing:0.2em;
+  color:#a07c2e;
+  font-weight:600;
+  margin:20px 0 10px;
+  text-transform:uppercase;
+}
+.nav-week:first-of-type{margin-top:0}
+.nav-item{
+  display:block;
+  color:#c4bfb3;
+  text-decoration:none;
+  padding:7px 12px;
+  border-radius:4px;
+  font-size:13.5px;
+  border-left:2px solid transparent;
+  transition:all 0.15s;
+  margin-bottom:2px;
+}
+.nav-item:hover{background:#2a2a2a;color:#fff;border-left-color:#a07c2e}
+.nav-item.sub{padding-left:24px;font-size:12.5px;color:#9a9485}
+.nav-item.active{background:#2a2a2a;color:#fff;border-left-color:#a07c2e}
+
+/* ===== MAIN ===== */
+.main{
+  flex:1;
+  max-width:calc(100% - var(--sidebar-w));
+  padding:0;
+}
+.content{
+  max-width:880px;
+  margin:0 auto;
+  padding:56px 64px 120px;
+  background:var(--paper);
+  min-height:100vh;
+  box-shadow:0 0 40px rgba(0,0,0,0.04);
+}
+
+/* ===== HEADER ===== */
+.doc-header{
+  border-bottom:3px double var(--ink);
+  padding-bottom:28px;
+  margin-bottom:48px;
+}
+.doc-label{
+  font-size:11px;
+  letter-spacing:0.3em;
+  color:var(--accent);
+  font-weight:600;
+  margin-bottom:8px;
+}
+.doc-title{
+  font-family:'Noto Serif KR', serif;
+  font-size:38px;
+  font-weight:700;
+  letter-spacing:-0.035em;
+  margin-bottom:8px;
+  line-height:1.25;
+}
+.doc-sub{
+  font-size:14px;
+  color:var(--muted);
+  font-style:italic;
+}
+
+/* ===== WEEK HEADER ===== */
+.week{
+  margin-top:120px;
+  padding-top:60px;
+  border-top:1px solid var(--line);
+}
+.week:first-of-type{margin-top:0;border-top:none;padding-top:0}
+.week-banner{
+  background:var(--ink);
+  color:#fff;
+  padding:28px 32px;
+  margin-bottom:56px;
+  border-left:6px solid var(--gold);
+  position:relative;
+}
+.week-banner::after{
+  content:"";
+  position:absolute;
+  top:0;right:0;bottom:0;
+  width:40%;
+  background:repeating-linear-gradient(
+    45deg,
+    transparent 0,
+    transparent 8px,
+    rgba(160,124,46,0.08) 8px,
+    rgba(160,124,46,0.08) 9px
+  );
+  pointer-events:none;
+}
+.week-num{
+  font-family:'JetBrains Mono',monospace;
+  font-size:12px;
+  letter-spacing:0.2em;
+  color:var(--gold);
+  margin-bottom:6px;
+}
+.week-title{
+  font-family:'Noto Serif KR', serif;
+  font-size:30px;
+  font-weight:700;
+  letter-spacing:-0.025em;
+  line-height:1.35;
+}
+
+/* ===== SECTION / SUBSECTION ===== */
+.section{margin-bottom:80px}
+.section + .section{margin-top:24px}
+.section-h{
+  display:flex;
+  align-items:baseline;
+  gap:14px;
+  margin-bottom:28px;
+  padding-bottom:12px;
+  border-bottom:2px solid var(--ink);
+}
+.section-num{
+  font-family:'JetBrains Mono',monospace;
+  font-size:13px;
+  background:var(--ink);
+  color:#fff;
+  padding:2px 8px;
+  font-weight:500;
+}
+.section-title{
+  font-family:'Noto Serif KR', serif;
+  font-size:25px;
+  font-weight:700;
+  letter-spacing:-0.025em;
+  line-height:1.4;
+}
+
+.subsection{margin-bottom:56px}
+.subsection + .subsection{margin-top:20px}
+.subsection-h{
+  font-size:19px;
+  font-weight:700;
+  color:var(--accent);
+  margin-bottom:18px;
+  padding-left:12px;
+  border-left:4px solid var(--accent);
+  letter-spacing:-0.015em;
+  line-height:1.5;
+}
+.sub-sub{
+  font-size:16.5px;
+  font-weight:700;
+  color:var(--ink);
+  margin:32px 0 14px;
+  padding:4px 0 4px 10px;
+  background:linear-gradient(90deg,var(--gold-soft) 0%,transparent 100%);
+  border-left:3px solid var(--gold);
+  letter-spacing:-0.01em;
+  line-height:1.5;
+}
+.subsection > .sub-sub:first-child,
+.subsection-h + .sub-sub{margin-top:18px}
+
+/* ===== CONTENT ===== */
+p{margin-bottom:14px;line-height:1.85}
+.lead{
+  font-size:15px;
+  color:var(--ink-soft);
+  padding:14px 18px;
+  background:var(--line-soft);
+  border-radius:2px;
+  margin-bottom:18px;
+  border-left:3px solid var(--muted);
+  line-height:1.8;
+}
+
+ul.clean,ol.clean{
+  list-style:none;
+  margin:10px 0 18px;
+  padding:0;
+}
+ul.clean>li,ol.clean>li{
+  position:relative;
+  padding:5px 0 5px 22px;
+  line-height:1.8;
+}
+ul.clean>li::before{
+  content:"▪";
+  position:absolute;
+  left:4px;
+  top:5px;
+  color:var(--accent);
+  font-size:13px;
+}
+ol.clean{counter-reset:ol-c}
+ol.clean>li{counter-increment:ol-c}
+ol.clean>li::before{
+  content:counter(ol-c) ".";
+  position:absolute;
+  left:0;
+  top:5px;
+  color:var(--accent);
+  font-weight:700;
+  font-family:'JetBrains Mono',monospace;
+  font-size:13px;
+}
+ul.dash{list-style:none;margin:8px 0 12px 16px;padding:0}
+ul.dash>li{position:relative;padding:3px 0 3px 14px;font-size:15px;color:var(--ink-soft);line-height:1.7}
+ul.dash>li::before{content:"−";position:absolute;left:0;color:var(--muted)}
+
+strong,b{color:var(--accent);font-weight:700}
+em{font-style:normal;background:var(--yellow-hl);padding:0 3px;border-radius:2px;font-weight:500}
+.kw{
+  background:var(--blue-soft);
+  color:var(--blue);
+  padding:1px 6px;
+  border-radius:3px;
+  font-weight:600;
+  font-size:14px;
+}
+.num-circle{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:22px;
+  height:22px;
+  background:var(--accent);
+  color:#fff;
+  border-radius:50%;
+  font-size:12px;
+  font-weight:700;
+  margin-right:8px;
+  font-family:'JetBrains Mono',monospace;
+  vertical-align:1px;
+}
+
+/* ===== CALLOUT BOXES ===== */
+.callout{
+  margin:24px 0;
+  padding:18px 22px;
+  border-radius:3px;
+  font-size:14.5px;
+  line-height:1.8;
+}
+.callout-title{
+  font-weight:700;
+  font-size:13px;
+  letter-spacing:0.1em;
+  margin-bottom:8px;
+  text-transform:uppercase;
+}
+.callout.ex{background:var(--gold-soft);border-left:4px solid var(--gold)}
+.callout.ex .callout-title{color:var(--gold)}
+.callout.note{background:var(--blue-soft);border-left:4px solid var(--blue)}
+.callout.note .callout-title{color:var(--blue)}
+.callout.warn{background:var(--accent-soft);border-left:4px solid var(--accent)}
+.callout.warn .callout-title{color:var(--accent)}
+.callout.faith{background:var(--green-soft);border-left:4px solid var(--green);font-family:'Noto Serif KR', serif;font-size:15px}
+.callout.faith .callout-title{color:var(--green);font-family:'Pretendard Variable', 'Pretendard',sans-serif}
+.callout.def{
+  background:#fff;
+  border:2px solid var(--ink);
+  position:relative;
+}
+.callout.def::before{
+  content:"DEFINITION";
+  position:absolute;
+  top:-9px;
+  left:16px;
+  background:var(--ink);
+  color:#fff;
+  font-size:10px;
+  letter-spacing:0.2em;
+  padding:2px 8px;
+  font-family:'JetBrains Mono',monospace;
+}
+
+/* ===== TABLES ===== */
+.tbl-wrap{margin:24px 0;overflow-x:auto}
+table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:14px;
+  background:#fff;
+}
+table th,table td{
+  padding:13px 15px;
+  text-align:left;
+  vertical-align:top;
+  border:1px solid var(--line);
+  line-height:1.7;
+}
+table th{
+  background:var(--ink);
+  color:#fff;
+  font-weight:600;
+  font-size:13px;
+  letter-spacing:0.05em;
+}
+table tr:nth-child(even) td{background:#faf8f3}
+table td ul{list-style:none;padding:0}
+table td ul li{padding-left:10px;position:relative;font-size:13.5px}
+table td ul li::before{content:"·";position:absolute;left:0;color:var(--accent);font-weight:700}
+
+.compare-tbl th.left-h{background:var(--blue)}
+.compare-tbl th.right-h{background:var(--accent)}
+
+/* ===== HIGHLIGHT SEQUENCE ===== */
+.period-timeline{
+  display:flex;
+  flex-direction:column;
+  gap:0;
+  margin:20px 0;
+}
+.period{
+  display:grid;
+  grid-template-columns:140px 1fr;
+  border-left:3px solid var(--line);
+  position:relative;
+}
+.period:hover{border-left-color:var(--accent)}
+.period-label{
+  padding:16px 14px;
+  background:var(--line-soft);
+  font-weight:700;
+  border-right:1px solid var(--line);
+}
+.period-label .era{font-size:15px;color:var(--ink);margin-bottom:4px}
+.period-label .yr{font-size:12px;color:var(--muted);font-family:'JetBrains Mono',monospace;font-weight:500}
+.period-body{
+  padding:16px 20px;
+  background:#fff;
+  font-size:14px;
+}
+.period-body ul.dash{margin:0}
+
+/* ===== MODEL DIAGRAM (logic model) ===== */
+.logic-flow{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:8px;
+  margin:28px 0;
+  font-size:12.5px;
+}
+.logic-node{
+  background:#fff;
+  border:2px solid var(--ink);
+  padding:10px 8px;
+  text-align:center;
+  position:relative;
+}
+.logic-node .n-h{
+  font-weight:700;
+  color:var(--accent);
+  font-size:13px;
+  margin-bottom:4px;
+}
+.logic-node .n-en{
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;
+  color:var(--muted);
+  margin-bottom:6px;
+}
+.logic-node::after{
+  content:"→";
+  position:absolute;
+  right:-10px;
+  top:50%;
+  transform:translateY(-50%);
+  font-size:14px;
+  color:var(--accent);
+  font-weight:700;
+  z-index:2;
+}
+.logic-node:last-child::after{display:none}
+
+/* ===== BSC quadrant ===== */
+.bsc-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+  margin:24px 0;
+}
+.bsc-cell{
+  border:1.5px solid var(--ink);
+  padding:14px;
+  background:#fff;
+  position:relative;
+}
+.bsc-cell .b-label{
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;
+  letter-spacing:0.1em;
+  color:var(--muted);
+  margin-bottom:4px;
+}
+.bsc-cell .b-title{
+  font-weight:700;
+  color:var(--accent);
+  margin-bottom:8px;
+  font-size:15px;
+}
+.bsc-cell .b-body{font-size:13.5px;line-height:1.65}
+
+/* ===== W4-5 EXTRA STYLES ===== */
+/* 단계 화살표 (인재확보 프로세스) */
+.step-flow{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin:18px 0;
+  align-items:stretch;
+}
+.step-flow .step{
+  flex:1 1 130px;
+  background:#fff;
+  border:1.5px solid var(--ink);
+  padding:10px 12px;
+  text-align:center;
+  font-size:13px;
+  position:relative;
+  min-width:110px;
+}
+.step-flow .step .s-num{
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;
+  color:var(--gold);
+  letter-spacing:0.15em;
+  margin-bottom:3px;
+}
+.step-flow .step .s-lbl{font-weight:700;color:var(--ink);font-size:13.5px}
+.step-flow .step:not(:last-child)::after{
+  content:"→";
+  position:absolute;
+  right:-11px;
+  top:50%;
+  transform:translateY(-50%);
+  color:var(--accent);
+  font-weight:700;
+  z-index:2;
+  background:var(--paper);
+  padding:0 2px;
+}
+
+/* Maslow 피라미드 */
+.pyramid{
+  margin:14px 0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.pyramid .lv{
+  padding:10px 16px;
+  color:#fff;
+  text-align:center;
+  font-weight:600;
+  font-size:14px;
+  margin-bottom:3px;
+  border-radius:2px;
+}
+.pyramid .lv-1{width:100%;background:#6b6b6b}
+.pyramid .lv-2{width:85%;background:#7a5e4b}
+.pyramid .lv-3{width:70%;background:#a07c2e}
+.pyramid .lv-4{width:55%;background:#8b5a2e}
+.pyramid .lv-5{width:40%;background:var(--accent)}
+
+/* ERG 3단 */
+.erg-stack{
+  margin:14px 0;
+}
+.erg-stack .erg-row{
+  padding:14px 18px;
+  color:#fff;
+  font-weight:600;
+  text-align:center;
+  border-bottom:2px solid var(--paper);
+  font-size:14.5px;
+}
+.erg-stack .erg-row small{display:block;font-size:12px;opacity:0.85;margin-top:3px;font-weight:400}
+.erg-stack .erg-g{background:var(--accent)}
+.erg-stack .erg-r{background:var(--gold)}
+.erg-stack .erg-e{background:var(--blue)}
+
+/* 리더십 수준 피라미드 (역삼각 스킬 매트릭스) */
+.skill-matrix{
+  display:grid;
+  grid-template-columns:160px repeat(3,1fr);
+  gap:3px;
+  margin:16px 0;
+  font-size:13px;
+}
+.skill-matrix .sm-h{
+  background:var(--ink);
+  color:#fff;
+  padding:10px;
+  text-align:center;
+  font-weight:600;
+  font-size:12.5px;
+}
+.skill-matrix .sm-cell{
+  padding:12px 8px;
+  text-align:center;
+  font-weight:500;
+  background:#fff;
+  border:1px solid var(--line);
+}
+.skill-matrix .sm-cell.tech{background:linear-gradient(90deg,var(--accent-soft) 0%, transparent 100%)}
+.skill-matrix .sm-cell.human{background:var(--gold-soft)}
+.skill-matrix .sm-cell.concept{background:linear-gradient(90deg,transparent 0%,var(--blue-soft) 100%)}
+.skill-matrix .sm-label{
+  padding:12px 10px;
+  background:var(--line-soft);
+  font-weight:700;
+  font-size:13px;
+  display:flex;
+  align-items:center;
+}
+
+/* 동기부여 과정 플로우 */
+.motiv-flow{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:8px;
+  margin:14px 0;
+  font-size:12.5px;
+  position:relative;
+}
+.motiv-flow .mf-node{
+  background:#fff;
+  border:2px solid var(--ink);
+  border-radius:50px;
+  padding:14px 10px;
+  text-align:center;
+  position:relative;
+}
+.motiv-flow .mf-node .mfh{font-weight:700;color:var(--accent);margin-bottom:4px;font-size:13px}
+.motiv-flow .mf-node .mfd{font-size:11.5px;color:var(--muted);line-height:1.4}
+.motiv-flow .mf-node:not(:last-child)::after{
+  content:"→";
+  position:absolute;
+  right:-10px;
+  top:50%;
+  transform:translateY(-50%);
+  font-weight:700;
+  color:var(--accent);
+  z-index:2;
+}
+.motiv-ctx{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+  margin-top:8px;
+}
+.motiv-ctx div{
+  background:var(--line-soft);
+  padding:8px 12px;
+  font-size:12.5px;
+  text-align:center;
+  border-left:3px solid var(--muted);
+}
+.motiv-ctx div strong{color:var(--ink);display:block;font-size:12px;margin-bottom:2px}
+
+/* 갈등 U자 그래프 */
+.conflict-graph{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:4px;
+  margin:16px 0;
+  text-align:center;
+  font-size:13px;
+}
+.conflict-graph .cg-col{padding:14px 10px;border:1px solid var(--line);background:#fff}
+.conflict-graph .cg-col.low{border-top:4px solid #c94141;background:#fef5f5}
+.conflict-graph .cg-col.mid{border-top:4px solid #3d6b4a;background:#f2f8f3}
+.conflict-graph .cg-col.high{border-top:4px solid #c94141;background:#fef5f5}
+.conflict-graph .cg-col .cgh{font-weight:700;margin-bottom:6px;font-size:14px}
+.conflict-graph .cg-col .cge{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);margin-bottom:4px}
+
+/* 리더십 유형 3컬럼 비교 */
+.three-col{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:10px;
+  margin:14px 0;
+}
+.three-col .tc-card{
+  background:#fff;
+  border:1px solid var(--line);
+  padding:14px 16px;
+  border-top:4px solid var(--accent);
+  font-size:13.5px;
+}
+.three-col .tc-card h5{
+  font-size:15px;
+  color:var(--accent);
+  margin-bottom:10px;
+  font-weight:700;
+  padding-bottom:6px;
+  border-bottom:1px dashed var(--line);
+}
+.three-col .tc-card .tc-sec{margin-top:8px}
+.three-col .tc-card .tc-sec-t{
+  font-size:11.5px;
+  letter-spacing:0.1em;
+  color:var(--gold);
+  font-weight:700;
+  margin-bottom:3px;
+}
+.three-col .tc-card ul.dash{margin:0}
+@media (max-width:900px){
+  .three-col{grid-template-columns:1fr}
+  .skill-matrix{grid-template-columns:1fr;font-size:12.5px}
+  .motiv-flow{grid-template-columns:1fr;gap:18px}
+  .motiv-flow .mf-node:not(:last-child)::after{content:"↓";right:50%;transform:translateX(50%);bottom:-16px;top:auto}
+  .step-flow .step:not(:last-child)::after{content:"↓";right:50%;transform:translateX(50%);top:auto;bottom:-10px}
+  .conflict-graph{grid-template-columns:1fr}
+}
+
+/* ===== W6-7 EXTRA STYLES ===== */
+/* SWOT 2x2 매트릭스 */
+.swot-matrix{
+  display:grid;
+  grid-template-columns:100px 1fr 1fr;
+  gap:3px;
+  margin:18px 0;
+  font-size:13.5px;
+}
+.swot-matrix .swot-hdr{
+  background:var(--ink);
+  color:#fff;
+  padding:10px 8px;
+  text-align:center;
+  font-weight:700;
+  font-size:12.5px;
+  letter-spacing:0.05em;
+}
+.swot-matrix .swot-side{
+  background:var(--ink);
+  color:#fff;
+  padding:16px 8px;
+  text-align:center;
+  font-weight:700;
+  font-size:12.5px;
+  writing-mode:vertical-rl;
+  transform:rotate(180deg);
+  letter-spacing:0.05em;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.swot-matrix .swot-cell{
+  padding:16px 18px;
+  min-height:100px;
+  border:1.5px solid var(--line);
+}
+.swot-matrix .swot-s{background:#eaf3e6;border-top:5px solid #3d6b4a}
+.swot-matrix .swot-w{background:#fde8d8;border-top:5px solid #c67a1a}
+.swot-matrix .swot-o{background:#e0e9f5;border-top:5px solid var(--blue)}
+.swot-matrix .swot-t{background:#fadede;border-top:5px solid var(--accent)}
+.swot-matrix .swot-cell .sw-big{
+  font-family:'Noto Serif KR', serif;
+  font-size:26px;
+  font-weight:700;
+  margin-bottom:4px;
+  display:block;
+  letter-spacing:-0.02em;
+}
+.swot-matrix .swot-s .sw-big{color:#3d6b4a}
+.swot-matrix .swot-w .sw-big{color:#c67a1a}
+.swot-matrix .swot-o .sw-big{color:var(--blue)}
+.swot-matrix .swot-t .sw-big{color:var(--accent)}
+.swot-matrix .swot-cell .sw-tag{
+  display:inline-block;
+  font-family:'JetBrains Mono',monospace;
+  font-size:10.5px;
+  letter-spacing:0.1em;
+  color:var(--muted);
+  margin-bottom:6px;
+}
+
+/* STP 플로우 (3단계) */
+.stp-flow{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+  margin:18px 0;
+}
+.stp-flow .stp-card{
+  background:#fff;
+  border:2px solid var(--ink);
+  padding:18px 16px;
+  position:relative;
+}
+.stp-flow .stp-card .stp-num{
+  position:absolute;
+  top:-12px;
+  left:16px;
+  background:var(--accent);
+  color:#fff;
+  padding:3px 10px;
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;
+  letter-spacing:0.15em;
+  font-weight:700;
+}
+.stp-flow .stp-card .stp-h{
+  font-size:17px;
+  font-weight:700;
+  color:var(--ink);
+  margin:4px 0 3px;
+}
+.stp-flow .stp-card .stp-en{
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;
+  color:var(--muted);
+  margin-bottom:10px;
+}
+.stp-flow .stp-card .stp-body{font-size:13px;line-height:1.65}
+.stp-flow .stp-card:not(:last-child)::after{
+  content:"→";
+  position:absolute;
+  right:-14px;
+  top:50%;
+  transform:translateY(-50%);
+  color:var(--accent);
+  font-weight:700;
+  font-size:18px;
+  z-index:2;
+  background:var(--paper);
+  padding:2px 4px;
+}
+
+/* 7P 마케팅믹스 카드 그리드 */
+.p7-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:10px;
+  margin:14px 0;
+}
+.p7-card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-left:5px solid var(--gold);
+  padding:14px 18px;
+  display:grid;
+  grid-template-columns:160px 1fr 1fr;
+  gap:16px;
+  align-items:start;
+  font-size:13.5px;
+  line-height:1.65;
+}
+.p7-card .p7-label{
+  font-weight:700;
+  font-size:15px;
+  color:var(--accent);
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+}
+.p7-card .p7-label .p7-en{
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;
+  color:var(--muted);
+  font-weight:500;
+  letter-spacing:0.05em;
+}
+.p7-card .p7-col-h{
+  font-size:11px;
+  letter-spacing:0.15em;
+  color:var(--gold);
+  font-weight:700;
+  text-transform:uppercase;
+  margin-bottom:4px;
+}
+@media (max-width:900px){
+  .p7-card{grid-template-columns:1fr;gap:8px}
+  .stp-flow{grid-template-columns:1fr;gap:20px}
+  .stp-flow .stp-card:not(:last-child)::after{content:"↓";right:50%;transform:translateX(50%);bottom:-18px;top:auto}
+  .swot-matrix{grid-template-columns:60px 1fr 1fr;font-size:12.5px}
+}
+
+/* 마케팅 활동과정 7단계 flow */
+.mk-process{
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:4px;
+  margin:16px 0;
+  font-size:12px;
+}
+.mk-process .mp-node{
+  background:var(--line-soft);
+  padding:10px 6px;
+  text-align:center;
+  position:relative;
+  border-top:3px solid var(--accent);
+}
+.mk-process .mp-node .mpn{
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;
+  color:var(--accent);
+  font-weight:700;
+  margin-bottom:3px;
+}
+.mk-process .mp-node .mph{
+  font-weight:700;
+  font-size:12.5px;
+  margin-bottom:4px;
+}
+.mk-process .mp-node .mpb{font-size:11px;color:var(--ink-soft);line-height:1.5;text-align:left}
+.mk-process .mp-node:not(:last-child)::after{
+  content:"▸";
+  position:absolute;
+  right:-7px;
+  top:50%;
+  transform:translateY(-50%);
+  color:var(--accent);
+  font-weight:700;
+  font-size:14px;
+  z-index:2;
+}
+@media (max-width:900px){
+  .mk-process{grid-template-columns:1fr;gap:10px}
+  .mk-process .mp-node:not(:last-child)::after{content:"▼";right:50%;transform:translateX(50%);bottom:-10px;top:auto}
+}
+
+/* ===== KEYWORDS GRID ===== */
+.kw-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+  margin:20px 0;
+}
+.kw-card{
+  background:#fff;
+  border:1px solid var(--line);
+  padding:12px 14px;
+  border-top:3px solid var(--accent);
+}
+.kw-card .kh{
+  font-weight:700;
+  font-size:14.5px;
+  color:var(--ink);
+  margin-bottom:4px;
+}
+.kw-card .kd{font-size:13px;color:var(--ink-soft);line-height:1.6}
+
+/* ===== EXAM TIP ===== */
+.exam-tip{
+  margin:24px 0;
+  padding:16px 20px;
+  background:#fff8e1;
+  border:1px dashed var(--gold);
+  font-size:13.5px;
+  color:#6d5a1f;
+}
+.exam-tip::before{
+  content:"📌 시험포인트";
+  display:block;
+  font-weight:700;
+  color:var(--gold);
+  margin-bottom:6px;
+  font-size:12px;
+  letter-spacing:0.1em;
+}
+
+/* ===== GANTT-PERT COMPARE ===== */
+.tech-card{
+  background:#fff;
+  border:1px solid var(--line);
+  padding:20px 22px;
+  margin:20px 0;
+}
+.tech-card h4{
+  font-size:16px;
+  color:var(--accent);
+  margin-bottom:10px;
+  font-weight:700;
+}
+.tech-card .eng{
+  font-family:'JetBrains Mono',monospace;
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* ===== SECTION RIBBON ===== */
+.ribbon{
+  display:inline-block;
+  background:var(--accent);
+  color:#fff;
+  padding:3px 12px;
+  font-size:11px;
+  letter-spacing:0.15em;
+  font-weight:600;
+  margin-bottom:10px;
+  font-family:'JetBrains Mono',monospace;
+}
+
+@media (max-width:1024px){
+  .sidebar{position:fixed;transform:translateX(-100%);z-index:100;transition:transform .3s}
+  .sidebar.open{transform:translateX(0)}
+  .main{max-width:100%}
+  .content{padding:40px 24px 80px}
+  .logic-flow{grid-template-columns:1fr;gap:20px}
+  .logic-node::after{content:"↓";right:50%;transform:translateX(50%);bottom:-18px;top:auto}
+  .bsc-grid,.kw-grid{grid-template-columns:1fr}
+  .period{grid-template-columns:100px 1fr}
+  .menu-toggle{display:block}
+}
+.menu-toggle{
+  display:none;
+  position:fixed;top:16px;left:16px;z-index:200;
+  background:var(--ink);color:#fff;border:none;
+  width:44px;height:44px;border-radius:3px;font-size:20px;
+  cursor:pointer;
+}
+@media (max-width:1024px){.menu-toggle{display:block}}
+@media print{
+  .sidebar,.menu-toggle{display:none}
+  .main{max-width:100%}
+  .content{box-shadow:none;padding:20px}
+  .week{page-break-before:always}
+  .week:first-of-type{page-break-before:auto}
+}
+</style>
+</head>
+<body>
+<button class="menu-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="app">
+
+<!-- ===== SIDEBAR ===== -->
+<aside class="sidebar">
+  <div class="brand">사회복지행정론</div>
+  <div class="brand-sub">단권화 · 시험대비</div>
+
+  <div class="nav-week">2주차 이론적 기초</div>
+  <a href="#w2-1" class="nav-item">1. 사회복지행정의 개념</a>
+  <a href="#w2-1-1" class="nav-item sub">(1) 개념 정의</a>
+  <a href="#w2-1-2" class="nav-item sub">(2) 필요성</a>
+  <a href="#w2-1-3" class="nav-item sub">(3) 특징</a>
+  <a href="#w2-2" class="nav-item">2. 이념과 책임성</a>
+  <a href="#w2-2-1" class="nav-item sub">(1) 이념</a>
+  <a href="#w2-2-2" class="nav-item sub">(2) 접근방법</a>
+  <a href="#w2-2-3" class="nav-item sub">(3) 지식·기술·태도</a>
+  <a href="#w2-2-4" class="nav-item sub">(4) 책임성</a>
+  <a href="#w2-3" class="nav-item">3. 발달과정</a>
+  <a href="#w2-3-1" class="nav-item sub">(1) 미국</a>
+  <a href="#w2-3-2" class="nav-item sub">(2) 한국</a>
+  <a href="#w2-christian" class="nav-item sub">※ 기독교사회복지</a>
+
+  <div class="nav-week">3주차 기획과 성과관리</div>
+  <a href="#w3-0" class="nav-item">0. 사회복지조직 설계</a>
+  <a href="#w3-1" class="nav-item">1. 기획</a>
+  <a href="#w3-1-1" class="nav-item sub">(1) 개념·필요성</a>
+  <a href="#w3-1-2" class="nav-item sub">(2) 유형</a>
+  <a href="#w3-1-3" class="nav-item sub">(3) 과정·평가</a>
+  <a href="#w3-1-4" class="nav-item sub">※ 논리모델</a>
+  <a href="#w3-2" class="nav-item">2. 성과관리</a>
+  <a href="#w3-2-1" class="nav-item sub">(1) 개념·구성요소</a>
+  <a href="#w3-2-2" class="nav-item sub">(2) BSC</a>
+
+  <div class="nav-week">4–5주차 인적자원관리</div>
+  <a href="#w45-0" class="nav-item">개요</a>
+  <a href="#w45-1" class="nav-item">1. 인재확보</a>
+  <a href="#w45-2" class="nav-item">2. 인재육성</a>
+  <a href="#w45-2-1" class="nav-item sub">(1) 직장연수</a>
+  <a href="#w45-2-2" class="nav-item sub">(2) 슈퍼비전</a>
+  <a href="#w45-3" class="nav-item">3. 리더십</a>
+  <a href="#w45-3-1" class="nav-item sub">개념</a>
+  <a href="#w45-3-2" class="nav-item sub">이론</a>
+  <a href="#w45-3-3" class="nav-item sub">유형·수준</a>
+  <a href="#w45-4" class="nav-item">4. 동기부여</a>
+  <a href="#w45-4-1" class="nav-item sub">과정</a>
+  <a href="#w45-4-2" class="nav-item sub">이론 9가지</a>
+  <a href="#w45-4-3" class="nav-item sub">사복조직 적용</a>
+  <a href="#w45-5" class="nav-item">5. 갈등관리</a>
+  <a href="#w45-6" class="nav-item">6. 조직몰입</a>
+
+  <div class="nav-week">6–7주차 마케팅/재정관리</div>
+  <a href="#w67-1-1" class="nav-item">(1) 마케팅 개념</a>
+  <a href="#w67-1-1-core" class="nav-item sub">핵심요소 4가지</a>
+  <a href="#w67-1-2" class="nav-item">(2) 사복조직 마케팅</a>
+  <a href="#w67-1-2-mix" class="nav-item sub">7P 마케팅믹스</a>
+  <a href="#w67-1-2-proc" class="nav-item sub">마케팅 활동과정</a>
+  <a href="#w67-1-2-swot" class="nav-item sub">※ SWOT 분석</a>
+  <a href="#w67-1-2-stp" class="nav-item sub">※ STP 전략</a>
+  <a href="#w67-1-3" class="nav-item">(3) 주요 마케팅 기법</a>
+  <a href="#w67-1-3-dm" class="nav-item sub">(1) 다이렉트 마케팅</a>
+  <a href="#w67-1-3-crm" class="nav-item sub">(2) CRM 마케팅</a>
+  <a href="#w67-1-3-cause" class="nav-item sub">(3) 공익연계 마케팅</a>
+  <a href="#w67-1-3-event" class="nav-item sub">(4) 이벤트 마케팅</a>
+  <a href="#w67-1-3-social" class="nav-item sub">(5) 사회 마케팅</a>
+  <a href="#w67-2" class="nav-item">2. 재정관리</a>
+  <a href="#w67-2-1" class="nav-item sub">(1) 재정관리 개요</a>
+  <a href="#w67-2-2" class="nav-item sub">(2) 예산 수립</a>
+  <a href="#w67-2-3" class="nav-item sub">(3) 예산 수립 과정</a>
+  <a href="#w67-2-4" class="nav-item sub">(4) 예산 구성</a>
+  <a href="#w67-2-5" class="nav-item sub">※ 세입·세출 결산 예시</a>
+  <a href="#w67-2-6" class="nav-item sub">(5) 예산 수립 이론</a>
+  <a href="#w67-2-6-a" class="nav-item sub">(1) 품목별 예산</a>
+  <a href="#w67-2-6-b" class="nav-item sub">(2) 성과주의 예산</a>
+  <a href="#w67-2-6-c" class="nav-item sub">(3) 기획 예산</a>
+  <a href="#w67-2-6-d" class="nav-item sub">(4) 영기준 예산</a>
+  <a href="#w67-2-7" class="nav-item sub">(6) 예산 집행</a>
+  <a href="#w67-2-8" class="nav-item sub">(7) 결산</a>
+  <a href="#w67-3" class="nav-item">3. 회계</a>
+  <a href="#w67-3-1" class="nav-item sub">(1) 회계 개념·활동</a>
+  <a href="#w67-3-2" class="nav-item sub">(2) 회계감사</a>
+</aside>
+
+<!-- ===== MAIN ===== -->
+<main class="main">
+<div class="content">
+
+  <header class="doc-header">
+    <div class="doc-label">SOCIAL WELFARE ADMINISTRATION</div>
+    <h1 class="doc-title">사회복지행정론 단권화</h1>
+    <p class="doc-sub">2주차 · 이론적 기초 &nbsp;|&nbsp; 3주차 · 기획과 성과관리 &nbsp;|&nbsp; 4–5주차 · 인적자원관리 &nbsp;|&nbsp; 6–7주차 · 마케팅 / 재정관리 / 회계</p>
+  </header>
+
+<!-- ========================================================
+  WEEK 2
+========================================================= -->
+<section class="week" id="week2">
+  <div class="week-banner">
+    <div class="week-num">WEEK 02</div>
+    <div class="week-title">사회복지행정의 이론적 기초</div>
+  </div>
+
+  <!-- ===== 1. 개념 ===== -->
+  <section class="section" id="w2-1">
+    <div class="section-h">
+      <span class="section-num">1</span>
+      <h2 class="section-title">사회복지행정의 개념</h2>
+    </div>
+
+    <!-- (1) 개념 -->
+    <div class="subsection" id="w2-1-1">
+      <h3 class="subsection-h">(1) 사회복지행정의 개념</h3>
+
+      <div class="callout def">
+        <p><strong>① 협의의 사회복지행정 (사회사업행정)</strong></p>
+        <ul class="clean">
+          <li>사회복지조직이 복지서비스를 계획하고 시행함으로써 변화를 이루어가는 과정</li>
+          <li>따라서 협의의 사회복지행정은 <em>사회복지실천방법 중 하나</em>로 간주됨</li>
+        </ul>
+        <div class="callout ex" style="margin-top:10px">
+          <div class="callout-title">예시</div>
+          사회복지관 – 결혼이주여성을 위한 사회적응 프로그램을 추진<br>
+          <span style="color:var(--muted);font-size:13px">(사회복지실천방법의 하나로 조직 차원에서 서비스를 계획, 시행하는 것)</span>
+        </div>
+      </div>
+
+      <div class="callout def" style="margin-top:20px">
+        <p><strong>② 광의의 사회복지행정</strong></p>
+        <ul class="clean">
+          <li>사회복지조직의 <em>전반적인 활동</em>
+            <div class="callout ex" style="margin-top:8px">
+              <div class="callout-title">예시</div>
+              사회복지관 – 성과관리, 인적자원관리, 재정관리 등 전반
+            </div>
+          </li>
+          <li>국가의 사회복지정책을 복지서비스로 구체화시키는 데 필요한 사회복지 분야의 <em>총체적 활동</em>
+            <div class="callout ex" style="margin-top:8px">
+              <div class="callout-title">예시</div>
+              다문화가족정책 → 다문화가족지원센터를 비롯한 공공, 민간부문의 복지서비스로 구체화
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <h4 class="sub-sub">예시: 제4차 다문화가족정책 기본계획(2023–2027)</h4>
+      <p style="font-size:14px;color:var(--ink-soft)"><strong>대과제 2(결혼이민자 정착주기별 지원)</strong> → 복지서비스로 구체화하려면?</p>
+      <ul class="clean">
+        <li>프로그램 / 서비스 개발</li>
+        <li>추진 및 전달체계</li>
+        <li>공공 및 민간 부문 다양한 전문기관과의 협력 필요</li>
+        <li>예산 계획 및 재원 조달 (정부, 기부/후원)</li>
+        <li>인적자원 교육, 훈련과 관리</li>
+        <li>서비스 질 관리</li>
+        <li>서비스 홍보</li>
+        <li>성과목표 설정 및 관리 / 모니터링과 평가</li>
+      </ul>
+    </div>
+
+    <!-- (2) 필요성 -->
+    <div class="subsection" id="w2-1-2">
+      <h3 class="subsection-h">(2) 사회복지행정의 필요성</h3>
+
+      <h4 class="sub-sub"><span class="num-circle">1</span>공식조직에 의한 활동</h4>
+      <ul class="clean">
+        <li>오늘날의 사회복지활동은 <em>공식적인 기관(조직)에 의한 전문적, 체계적 활동</em></li>
+        <li>사회복지사가 수행하는 실천활동 또한 <strong>개인 차원보다는 조직에 소속되어 조직을 통해서</strong>
+          <div style="margin-top:6px;color:var(--muted);font-size:13.5px">( 조직전문직 / organizational professional ≠ 개인전문직 )</div>
+        </li>
+        <li>사회문제, 클라이언트, 실천활동과 기술 등뿐 아니라 <strong>기관(조직)에 대하여도</strong> 알아야 함
+          <div style="margin-top:6px;color:var(--muted);font-size:13.5px">(예: 조직구조, 인적자원관리, 재정관리, 마케팅과 홍보 등)</div>
+        </li>
+        <li>따라서 조직에 소속되어 조직을 통해서 일하는 (예비)사회복지사는 <span class="kw">사회복지행정 지식과 기술 필요</span></li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">2</span>혼란스러운 조직상태의 극복</h4>
+      <ul class="clean">
+        <li>만약 행정이 존재하지 않는다면, 사회복지 기관/단체는 <em>혼란과 무질서</em>를 경험하게 될 것
+          <ul class="dash">
+            <li>인적자원관리 차원에서 역할과 책임, 소통과 협업, 보고와 슈퍼비전 등 부재</li>
+            <li>사회복지 실천활동에서도 불규칙적, 비체계적, 모니터링과 평가 부재 등</li>
+          </ul>
+        </li>
+        <li>사회복지행정은 결국 <strong>조직 기반의 사회복지실천을 지원하고 관리</strong>하기 위한 것
+          <ul class="dash">
+            <li>조직의 사회복지실천의 효과성과 효율성, 전문성 제고 / 질 높은 서비스 제공 / 책무성 확보</li>
+          </ul>
+        </li>
+        <li>따라서 사회복지기관은 <em>효과적이고 효율적이며 책임 있는 기관 운영</em>을 위해 사회복지행정이 필요</li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">3</span>미션, 비전, 목표 관리</h4>
+      <ul class="clean">
+        <li>사회복지조직이 설립 목적과 추구하는 바를 실현하고 이용자에게 최선의 기여를 하기 위해서는, 추구하는 바가 <strong>무엇인지(what), 왜 추구하는지(why), 어떻게 실현할 것인지(how)</strong> 명확해야 함</li>
+        <li>미션, 비전, 목표의 설정과 관리, 구성원과의 공유, 구성원 및 각 사업에 내재화 필요</li>
+      </ul>
+
+      <div class="kw-grid" style="margin-top:14px">
+        <div class="kw-card">
+          <div class="kh">미션 (Mission)</div>
+          <div class="kd">목적과 원칙, 기본이념 / <strong>"why"</strong></div>
+        </div>
+        <div class="kw-card">
+          <div class="kh">비전 (Vision)</div>
+          <div class="kd">사회복지기관의 미래 구상 / 미션 실현을 위한 장기전략 / <strong>"to be"</strong></div>
+        </div>
+        <div class="kw-card" style="grid-column:1/-1">
+          <div class="kh">목표 (Goal)</div>
+          <div class="kd">비전을 구체화한 것 / <strong>언제까지 무엇을 이룰 것인지</strong></div>
+        </div>
+      </div>
+
+      <ul class="clean" style="margin-top:14px">
+        <li>따라서 조직의 미션, 비전, 목표 관리를 위해 사회복지행정의 활용 필요
+          <ul class="dash">
+            <li>성과관리, 인적자원관리(동기부여, 인재육성, 인사관리), 재정관리, 서비스 평가 등</li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="callout ex">
+        <div class="callout-title">예시 · 은평종합사회복지관 비전/미션/인재상</div>
+        <p><strong>미션:</strong> "감리회태화복지재단 은평종합사회복지관은 섬김과 나눔의 정신으로 소외된 이웃의 삶의 질을 향상시킴으로써 하나님의 큰 평화를 실현합니다."</p>
+        <p style="margin-top:8px"><strong>은평비전 2026</strong></p>
+        <ul class="clean" style="margin-top:4px">
+          <li><strong>비전1. 우리동네 맞춤 밀착형 복지관</strong> — ① 동별 특화사업을 개발하고 운영하는 복지관 ② 지역주민과 파트너가 되어 일하는 복지관 ③ 지역사회와 네트워킹을 통해 파트너십을 강화하는 복지관</li>
+          <li><strong>비전2. 조화를 이루어가는 은평공동체</strong> — ① 신뢰를 바탕으로 협력하는 은평공동체 ② 섬김으로 함께하는 은평공동체 ③ 일과 쉼의 조화로움을 추구하는 은평공동체</li>
+        </ul>
+        <p style="margin-top:8px"><strong>인재상:</strong> 전문성, 주도성, 인성, 영성</p>
+      </div>
+    </div>
+
+    <!-- (3) 특징 -->
+    <div class="subsection" id="w2-1-3">
+      <h3 class="subsection-h">(3) 사회복지행정의 특징</h3>
+
+      <h4 class="sub-sub">※ 사회복지행정의 고유한 특징 (휴먼서비스 / 가치지향적)</h4>
+
+      <div class="callout warn">
+        <div class="callout-title">① 도덕적 가치지향 / 그와 동시에 도덕적 딜레마와 선택에 직면하는 경우도 많음</div>
+        <span style="color:var(--muted);font-size:13.5px">예를 들어 가족보호 vs. 격리(친권박탈) / 가정폭력 피해여성이자 자녀학대를 방조한 엄마</span>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-title">② 자원확보를 위하여 다양한 집단과 소통 / 이질성을 조화롭게 중재할 수 있어야 함</div>
+        <span style="color:var(--muted);font-size:13.5px">조직 또는 특정 프로그램이 추구하는 공익 – 기부자 욕구(인정, 보람, 홍보) 중재</span>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-title">③ 차별받거나 외면당하는 집단이 관심과 지원을 받을 수 있도록 옹호함</div>
+        <span style="color:var(--muted);font-size:13.5px">사회문제, 소외집단에 대한 인식과 관심, 새로운 관점, 행동촉발 등</span>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-title">④ 자원집중 및 타 기관과의 협력 증진</div>
+        <ul class="dash">
+          <li>최근 사례관리, 기관 성공에 있어 서비스 협력의 중요성이 높아지고 있음</li>
+          <li>지역사회 내 통합적 복지 추구 (서비스 중복과 누락, 분절, 파편화 방지)</li>
+          <li>(예) 지역사회보장협의체 / 지역사회 통합돌봄체계 / 청소년안전망체계 등</li>
+        </ul>
+      </div>
+
+      <h4 class="sub-sub">※ 일반행정과 사회복지행정의 공통점과 차이점</h4>
+      <div class="tbl-wrap">
+        <table class="compare-tbl">
+          <thead>
+            <tr><th class="left-h">공통점</th><th class="right-h">차이점</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <ul>
+                  <li>대안을 모색하고 실행, 평가하는 <strong>문제해결 과정</strong></li>
+                  <li>상호 관련된 부분들이 모여서 이루어진 <strong>체계</strong></li>
+                  <li>인적, 물적 자원을 동원하고 조직화</li>
+                  <li><strong>공공의지(public will)</strong>를 실현시키는 것과 관련</li>
+                  <li>업무조정, 직무평가 등이 이루어짐</li>
+                  <li>관리자에 의해 의사결정, 평가 등이 수행됨</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><strong>이용자와 직접 접촉 / 이용자 참여</strong>에 초점 (ex) 환경관련 행정 vs. 사회복지행정</li>
+                  <li>복지증진이라는 <strong>공익을 위해 사회로부터 위임</strong> (ex) 사회복지시설, 사회복지법인</li>
+                  <li><strong>목표의 모호성 / 성과측정의 어려움</strong></li>
+                  <li>이용자와 사회복지사의 관계 (효과성, 효율성 등에 영향)</li>
+                  <li><strong>투입 원료가 인간</strong> → 사회복지사의 지식과 기술, 태도 중요</li>
+                  <li>도덕적 정당성 / 사회적 책임성</li>
+                  <li>지식과 기술의 <strong>불확실성</strong></li>
+                  <li><strong>지역사회</strong>와 밀접한 관련 / 지역사회에 대한 이해</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2. 이념과 책임성 ===== -->
+  <section class="section" id="w2-2">
+    <div class="section-h">
+      <span class="section-num">2</span>
+      <h2 class="section-title">사회복지행정의 이념과 책임성</h2>
+    </div>
+
+    <!-- (1) 이념 -->
+    <div class="subsection" id="w2-2-1">
+      <h3 class="subsection-h">(1) 사회복지행정의 이념</h3>
+
+      <div class="lead">
+        <strong>사회복지행정의 이념</strong>이란 사회복지행정이 지향하는 가치를 의미. 사회복지행정가들에게 임무와 당면문제를 완수하는 데 있어 <em>원칙</em>을 제시함.<br>
+        <strong>핵심 4가지 이념(가치):</strong> <span class="kw">효과성</span> · <span class="kw">효율성</span> · <span class="kw">합법성</span> · <span class="kw">민주성</span><br>
+        → 즉 사회복지정책을 사회복지서비스로 전환함에 있어(광의), 또는 사회복지조직이 사회복지서비스를 계획·수행함에 있어(협의) <strong>효과적이고 효율적이고 합법적이고 민주적</strong>이어야 함을 의미.
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">1</span>효과성 (Effectiveness)</h4>
+      <ul class="clean">
+        <li>사회복지조직이 <em>계획한 목표를 달성하는 정도</em></li>
+        <li>지역사회 욕구나 소망에 부응하는 정도</li>
+        <li>명확한 목표 설정 및 평가 계획 중요
+          <ul class="dash">
+            <li><strong>산출목표</strong> / <strong>성과목표</strong> / <strong>영향력(impact)</strong></li>
+            <li>평가도구와 방법</li>
+          </ul>
+        </li>
+      </ul>
+      <div class="callout ex">
+        <div class="callout-title">예시 · 자립역량 강화를 위한 직업기술훈련 프로그램</div>
+        <ul class="clean">
+          <li><strong>산출목표:</strong> 교육과정 O회 운영, OO명 참여/수료</li>
+          <li><strong>성과목표:</strong> 자립역량 및 지역사회 적응 향상 <span style="color:var(--muted)">(자립준비도 척도/지역사회적응 척도, 사전사후 평가)</span></li>
+          <li><strong>영향력(impact):</strong> 가족관계 개선, 지역사회 참여 등</li>
+        </ul>
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">2</span>효율성 (Efficiency)</h4>
+      <ul class="clean">
+        <li>투입자원(인적, 물적 자원) 대비 최대의 성과 = <strong>산출 / 투입</strong></li>
+        <li>업무의 <em>전문화</em> (낭비와 중복 제거)</li>
+        <li>업무의 <em>전문지식화</em> (정확하고 엄밀한 업무수행)</li>
+      </ul>
+      <div class="callout ex">
+        <div class="callout-title">예시 · 자립역량 강화 직업기술훈련</div>
+        <ul class="clean">
+          <li><strong>투입:</strong> 총사업비 / 사업기간</li>
+          <li><strong>산출 또는 성과:</strong> 참여인원 / 산출, 성과목표</li>
+          <li><strong>주의:</strong> 효율성보다 <em>이용자의 만족, 지속적/장기적 변화</em>를 더 중요하게 볼 것</li>
+        </ul>
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">3</span>합법성 (Legality)</h4>
+      <ul class="clean">
+        <li>사회복지행정 작용이 <em>법에 근거</em>하여 이루어져야 함</li>
+        <li><strong>규범적 차원의 합법성:</strong> 사회복지행정이 법적 허용범위 내에서 법을 준수하며 수행
+          <div style="color:var(--muted);font-size:13.5px;margin-top:4px">(ex) 사회복지시설에 대하여, 법에서 의무사항/금지사항 등을 규정</div>
+        </li>
+        <li><strong>사실적 관계 차원의 합법성:</strong> 법과 행정의 관계 (법 → 행정의 정당성 부여, 행정 → 법을 집행)
+          <div style="color:var(--muted);font-size:13.5px;margin-top:4px">(ex) 다문화가족지원법 → 다문화가족정책을 서비스로 구체화하는 데 법적 근거와 정당성 제공. 이러한 구체화 과정 곧 사회복지행정을 통해 다문화가족지원법은 <em>살아있는 법</em>이 됨</div>
+        </li>
+        <li><strong>⚠ 주의:</strong> 지나친 합법성의 강조는 사회복지행정의 <em>형식화 초래, 사각지대 야기</em></li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">4</span>민주성 (Democracy)</h4>
+      <ul class="clean">
+        <li>이용자/클라이언트의 입장에서, 그들의 뜻에 따라 서비스를 전달함을 의미</li>
+        <li><strong>실질적 민주성 + 절차적 민주성 모두 고려</strong>
+          <ul class="dash">
+            <li><strong>실질적 민주성:</strong> 클라이언트/이용자 참여와 정보공개, 의견수렴 및 반영</li>
+            <li><strong>절차적 민주성:</strong> 절차</li>
+          </ul>
+        </li>
+        <li><em>인권존중, 클라이언트의 이익 최우선</em> 등의 원리를 고려할 때, 매우 중요한 이념(가치)</li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">5</span>그 외: 공평성, 접근성</h4>
+      <ul class="clean">
+        <li><strong>공평성:</strong> 동일한 욕구를 가진 대상자에게 동일한 혜택 제공</li>
+        <li><strong>접근성:</strong>
+          <ul class="dash">
+            <li>물리적 접근성 (위치, 대중교통 접근, 편의시설 등)</li>
+            <li>정보적 접근성 (정보, 언어, 법 등)</li>
+            <li>심리적 접근성 (권력관계, 낙인 등)</li>
+          </ul>
+        </li>
+      </ul>
+
+    </div>
+
+    <!-- (2) 접근방법 -->
+    <div class="subsection" id="w2-2-2">
+      <h3 class="subsection-h">(2) 사회복지행정의 접근방법</h3>
+      <p style="color:var(--muted);font-size:14px;margin-bottom:12px">※ 일반행정의 접근방법 활용</p>
+
+      <h4 class="sub-sub"><span class="num-circle">1</span>제도적 접근방법</h4>
+      <ul class="clean">
+        <li><em>법과 제도를 중심</em>으로 하는 접근</li>
+        <li>목적을 달성하는 데 필요한 법규, 제도적 상황과 조건에 초점</li>
+        <li>주로 <strong>새로운 사회복지서비스를 도입하거나 전달체계를 구축</strong>할 때</li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">2</span>역사적 접근방법</h4>
+      <ul class="clean">
+        <li>과거의 역사적인 과정과 사건의 의미를 파악, 이를 통하여 과거와 현재를 연결하고 <em>미래에 대한 합리적인 예측과 지침</em>을 얻기 위해 시도하는 접근</li>
+        <li>사회복지조직에서 수행하는 사회복지활동이 어떻게 발전해 왔는지, 어떻게 오늘날의 모습에 이른 것인지 그 <strong>역사적 맥락</strong>을 이해할 때 유용</li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">3</span>클라이언트 중심 접근방법</h4>
+      <ul class="clean">
+        <li>사회복지행정의 존재 이유는 <em>클라이언트의 복지</em> → 따라서 사회복지행정가의 임무는 클라이언트의 복지 증진</li>
+        <li>클라이언트에 대한 존경</li>
+        <li>조직의 임무와 목적, 클라이언트의 성과에 의한 과업 규정</li>
+        <li><strong>행동지향적 관리</strong> (불리한 여건 속에서도 성과 만들기)</li>
+        <li><strong>학습의 원리</strong></li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">4</span>컴플라이언스 접근방법</h4>
+      <ul class="clean">
+        <li><strong>컴플라이언스:</strong> 법령과 규제 등을 준수하는 행동 / <em>법령 준수에 의한 엄격한 내부통제</em> 강조</li>
+        <li>조직의 성실성, 준법성 등 강조</li>
+        <li>클라이언트의 <strong>인권보호, 사생활보호, 자기결정권</strong> 등의 유용</li>
+      </ul>
+    </div>
+
+    <!-- (3) 지식·기술·태도 -->
+    <div class="subsection" id="w2-2-3">
+      <h3 class="subsection-h">(3) 사회복지행정가의 지식과 기술, 태도</h3>
+
+      <h4 class="sub-sub"><span class="num-circle">1</span>사회복지행정가로서 사회복지사</h4>
+      <ul class="clean">
+        <li>사회복지사는 실무자로서 경험을 축적 → <em>사회복지행정가/관리자의 지위</em></li>
+        <li>인간행동과 사회문제의 이해 토대 + 사회복지행정에 대한 기본적 지식과 기술, 태도</li>
+      </ul>
+      <p style="margin-top:10px"><strong>기본요소 (Skidmore, 1995)</strong></p>
+      <div class="kw-grid">
+        <div class="kw-card"><div class="kh">수용과 관심</div></div>
+        <div class="kw-card"><div class="kh">창의성과 민주성</div></div>
+        <div class="kw-card"><div class="kh">신뢰와 인정</div></div>
+        <div class="kw-card"><div class="kh">기획과 조직화</div></div>
+        <div class="kw-card"><div class="kh">우선순위 설정과 권한위임</div></div>
+        <div class="kw-card"><div class="kh">의사결정과 의사전달</div></div>
+        <div class="kw-card" style="grid-column:1/-1"><div class="kh">동기부여와 촉진</div></div>
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">2</span>사회복지행정가의 지식 (Skidmore, 1983)</h4>
+      <ul class="clean">
+        <li>기관의 비전과 미션, 목표 / 기관의 정책과 자원</li>
+        <li>인간행동의 역동성</li>
+        <li>지역사회 자원</li>
+        <li>사회복지 방법론</li>
+        <li>관리의 원칙, 과정, 기술</li>
+        <li>사회복지 관련 전문단체와 협회</li>
+        <li>조직이론</li>
+        <li>평가과정과 기법</li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">3</span>사회복지행정가의 기술 (NASW)</h4>
+      <ul class="clean">
+        <li>현실에 근거하여 <strong>계획하고 그 실행가능성을 사정</strong>하는 기술</li>
+        <li>각종 대안을 개발하고 각 대안의 결정이 가져올 <strong>영향을 예견, 평가</strong>하는 기술</li>
+        <li>평가결과에 따라 <strong>우선순위를 정하고 최적 대안을 결정</strong>하는 기술</li>
+        <li>개인적 균형을 유지하면서 <strong>다양한 역할과 과업을 처리</strong>하는 기술</li>
+        <li><strong>관료제와 조직이론의 기능에 입각</strong>하여 기관 목표를 달성하는 기술</li>
+        <li>능률성 향상을 위해 <strong>조직 내 개인과 집단의 특수한 능력을 활용</strong>하는 기술</li>
+        <li>적절한 <strong>권한위임과 의사소통</strong> 기술</li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">4</span>사회복지행정가의 태도 (Skidmore, 1995)</h4>
+      <ul class="clean">
+        <li>개별 직원을 존중하는 태도</li>
+        <li>인간의 불완전성을 용인하려는 태도</li>
+        <li>최적의 업무환경과 분위기를 제공하려는 태도</li>
+        <li>개인의 가치와 기관의 가치를 조화시키려는 태도</li>
+        <li>변화에 대한 긍정적인 태도</li>
+        <li>기관의 성장과 발전을 가장 중요시하는 태도</li>
+      </ul>
+    </div>
+
+    <!-- (4) 책임성 -->
+    <div class="subsection" id="w2-2-4">
+      <h3 class="subsection-h">(4) 사회복지행정가의 책임성</h3>
+
+      <div class="callout def">
+        <p>본래 <strong>책임성</strong>은 활동 과정에 정당성을 갖추고 활동 결과에 책임을 지는 것.</p>
+        <p style="margin-top:8px">따라서 사회복지행정가의 책임성은 <em>사회복지 윤리강령을 준수</em>, 전문직의 지식체계를 충실히 적용 → 클라이언트와 지역사회의 욕구를 충족시키기 위한 서비스를 제공 <strong>(사회복지서비스의 효과성과 효율성)</strong></p>
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">1</span>책임성의 대상</h4>
+      <ul class="clean">
+        <li><strong>클라이언트:</strong> 사회복지행정가는 <em>클라이언트의 복지증진</em>의 책임</li>
+        <li><strong>사회:</strong> 사회복지행정을 통해 <em>사회의 복지 향상</em>에 기여</li>
+        <li><strong>사회복지전문직:</strong> 사회복지전문직의 <em>효과성을 올리고 위신을 높일 책임</em></li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">2</span>책임성의 영역</h4>
+      <div class="kw-grid">
+        <div class="kw-card"><div class="kh">적용 영역</div><div class="kd">서비스 대상 범위가 적절했는지</div></div>
+        <div class="kw-card"><div class="kh">전달 영역</div><div class="kd">자격 있는 전문가에 의해 서비스가 전달되었는지</div></div>
+        <div class="kw-card"><div class="kh">영향 영역</div><div class="kd">클라이언트의 삶과 지역사회에 긍정적 파급효과를 가져왔는지</div></div>
+        <div class="kw-card"><div class="kh">효율성 영역</div><div class="kd">투입 대비 성과가 있었는지</div></div>
+        <div class="kw-card" style="grid-column:1/-1"><div class="kh">재정 영역</div><div class="kd">재정집행이 투명하게 이루어졌는지</div></div>
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">3</span>책임성에 영향을 미치는 요인</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th style="width:20%">구분</th><th>내용</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>내적 요인</strong></td>
+              <td>
+                <ul>
+                  <li><strong>서비스의 다양성:</strong> 욕구가 다양해짐에 따라 서비스가 다양해짐 → 서비스가 다양할 때 보다 많은 책임성 요구</li>
+                  <li><strong>기술의 복잡성:</strong> 실천기술이 복잡해지고 다양해지면서 그에 대한 효과성과 효율성 입증 더욱 필요</li>
+                  <li><strong>목표의 불확실성:</strong> 목표가 불확실한 만큼, 보다 많고 다양한 책임을 안게 됨</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>외적 요인</strong></td>
+              <td>
+                <ul>
+                  <li><strong>공급주체의 다원화:</strong> 복지조직 외 종교단체, NGO, 기업 등 → 사회복지 핵심기관으로 보다 책임성 증명</li>
+                  <li><strong>민영화:</strong> 민영화 경향으로 인하여 생산성, 효율성 향상의 요구 높아짐</li>
+                  <li><strong>법률 정비:</strong> 법적으로도 시설평가 등 의무화 / 책임성 요구</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. 발달과정 ===== -->
+  <section class="section" id="w2-3">
+    <div class="section-h">
+      <span class="section-num">3</span>
+      <h2 class="section-title">사회복지행정의 발달</h2>
+    </div>
+
+    <!-- (1) 미국 -->
+    <div class="subsection" id="w2-3-1">
+      <h3 class="subsection-h">(1) 미국 사회복지행정의 발달</h3>
+
+      <div class="period-timeline">
+        <div class="period">
+          <div class="period-label">
+            <div class="era">인식기</div>
+            <div class="yr">19c 중반–1920s</div>
+          </div>
+          <div class="period-body">
+            <ul class="dash">
+              <li>남북전쟁 이후 빈곤, 실업, 범죄 등 각종 사회문제</li>
+              <li>그 결과 <strong>자선조직협회(COS) &amp; 인보관 활동</strong></li>
+              <li><strong>밀포드 회의</strong> – 개별사회사업, 집단사회사업, 지역사회조직, 사회복지조사와 함께 <em>사회복지행정이 실천방법으로 인정 받음</em></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="period">
+          <div class="period-label">
+            <div class="era">기초정립기</div>
+            <div class="yr">1930s–1950s</div>
+          </div>
+          <div class="period-body">
+            <ul class="dash">
+              <li><strong>경제대공황</strong>으로 대량 실업과 빈곤</li>
+              <li>연방정부가 사회문제 해결에 직접 개입하면서 사회복지행정 토대</li>
+              <li><strong>1935년 사회보장법 제정</strong>으로 공공사회복지행정 확대</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="period">
+          <div class="period-label">
+            <div class="era">정체기</div>
+            <div class="yr">1960s</div>
+          </div>
+          <div class="period-body">
+            <ul class="dash">
+              <li>사회복지대학 교과과정 내 사회복지행정 포함</li>
+              <li>그러나 <strong>빈곤과의 전쟁 실패</strong> → 인권운동, 반전운동 등 시민운동</li>
+              <li><em>지역사회조직 사업이 활발해지면서 사회복지행정 정체기</em></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="period">
+          <div class="period-label">
+            <div class="era">발달기 ①</div>
+            <div class="yr">1970s</div>
+          </div>
+          <div class="period-body">
+            <ul class="dash">
+              <li>베트남전쟁 영향으로 경제악화, 인플레이션 등 심각한 도전</li>
+              <li>정부의 사회복지 재정 삭감에 따라 <em>사회복지행정 관심 증대</em></li>
+              <li>사회복지행정 교육 확대 → <strong>학문의 정체성 확립</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="period">
+          <div class="period-label">
+            <div class="era">발달기 ②</div>
+            <div class="yr">1980s</div>
+          </div>
+          <div class="period-body">
+            <ul class="dash">
+              <li><strong>레이건 정부</strong>가 '작은 정부'를 표방하며 사회복지 분야에서 연방정부의 역할을 축소시키고 <em>공공서비스를 민영화</em>하기 시작</li>
+              <li><strong>서비스 구매계약, 보조금 지급 확대</strong> → 민간 부문 활성화</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="period">
+          <div class="period-label">
+            <div class="era">도전과 응징기</div>
+            <div class="yr">1990s~</div>
+          </div>
+          <div class="period-body">
+            <ul class="dash">
+              <li><strong>신자유주의적 기조</strong> (공공복지서비스의 민영화, 지방화, 시장화)</li>
+              <li>사회복지 <em>공급주체 다원화</em> / 민간의 역할 증대</li>
+              <li><strong>영리조직의 경영방식, 경영기법 도입</strong> (ex. 마케팅)</li>
+              <li>다양한 조직이 늘어나면서 <em>인적자원관리, 리더십</em>에 대한 관심</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- (2) 한국 -->
+    <div class="subsection" id="w2-3-2">
+      <h3 class="subsection-h">(2) 한국 사회복지행정의 발달</h3>
+
+      <div class="period-timeline">
+        <div class="period">
+          <div class="period-label">
+            <div class="era">사회복지<br>전문활동<br>태동기</div>
+            <div class="yr">~1945</div>
+          </div>
+          <div class="period-body">
+            <ul class="dash">
+              <li><strong>1906년</strong> 인보관 성격의 반열방 (미국 감리교 선교사) / <strong>1921년</strong> 태화여자관</li>
+              <li><strong>1944년 조선구호령</strong> (근대적 의미의 공공부조 시작 → 형식상, 명문상 불과)</li>
+              <li>따라서 1945년 이전까지는 <em>단순 자선, 시혜적 성격</em></li>
+              <li>사회복지행정은 아직 발달하기 전이었다고 볼 수 있음</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="period">
+          <div class="period-label">
+            <div class="era">외원기관 활동<br>및 사회복지<br>행정 기틀마련</div>
+            <div class="yr">1946–1970s</div>
+          </div>
+          <div class="period-body">
+            <ul class="dash">
+              <li>해방 이후 3년간 <strong>미군정</strong> – 공공복지 제공 / 긴급구호 위주</li>
+              <li><strong>1950년대 외원기관의 활동 활발</strong> / 긴급구호 위주 (조직적, 전문적인 사회복지행정은 이루어지지 못함)</li>
+              <li><strong>1961년 생활보호법 제정</strong>, 공공부조 시행 / 조선구호령의 틀</li>
+              <li><strong>1970년 사회복지사업법 제정</strong> → 민간 사회복지기관에 대한 지원과 지도감독의 법적 근거</li>
+              <li>그러나 성장위주 정책으로 사회복지행정 발달 어려움</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="period">
+          <div class="period-label">
+            <div class="era">사회복지행정<br>발달기 ①</div>
+            <div class="yr">1980s</div>
+          </div>
+          <div class="period-body">
+            <ul class="dash">
+              <li>여러 가지 사회문제가 등장, 민주화 요구 분출</li>
+              <li>각종 사회복지 관련 법 제정, 개정 / 사회복지시설과 기관 설립 활발</li>
+              <li><strong>1982년 사회복지사 윤리강령 제정</strong> → 사회복지 영역에서 전문가의 책임/역할에 대한 인식 확산</li>
+              <li><strong>1987년</strong> 저소득층 밀집지역 동사무소 <strong>사회복지전문요원 배치</strong> → 공공사회복지행정이 본격적으로 발달하는 <em>전환점</em></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="period">
+          <div class="period-label">
+            <div class="era">사회복지행정<br>발달기 ②</div>
+            <div class="yr">1990s</div>
+          </div>
+          <div class="period-body">
+            <ul class="dash">
+              <li><strong>신보수주의</strong>의 영향으로 민간부문의 역할과 책임이 강조</li>
+              <li>사회복지법인들이 기관 설립 또는 위탁 운영 (민간 사회복지행정)</li>
+              <li><strong>1992년 사회복지사업법 개정</strong> – 사회복지전담공무원과 사회복지사무소 (공공사회복지 인력의 제도화)</li>
+              <li><strong>1995년 보건복지사무소</strong> 시범 운영</li>
+              <li><strong>1997년 사회복지사업법 전면 개정</strong> – 사회복지시설 설치가 허가제에서 <em>신고제로 변경</em> (민간 활성화), <em>사회복지시설 평가제도 도입</em> (효과성과 효율성에 대한 관심)</li>
+              <li><strong>1998년 사회복지공동모금회 설립</strong></li>
+              <li><strong>1999년 한국사회복지행정학회 창립</strong> → 학문적 기틀 마련</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="period">
+          <div class="period-label">
+            <div class="era">사회복지행정<br>확립기 ①</div>
+            <div class="yr">2000s</div>
+          </div>
+          <div class="period-body">
+            <ul class="dash">
+              <li><strong>2000년 국민기초생활보장제도 도입</strong> (요보호자 → <em>수급권자</em>) – 수급범위 확대 / 신청자 급증 → 수급요건 검증 필요성 → 전문인력 확충</li>
+              <li><strong>2003년 사회복지사 1급 자격 국가고시 도입</strong> (전문성 확보)</li>
+              <li><strong>2004년 사회복지사무소 시범 운영</strong> (공공과 민간 사회복지 결합) → 성과평가 없이 2006년 <strong>주민생활지원서비스</strong>로 개편</li>
+              <li><strong>2005년 지역사회복지협의체 운영</strong></li>
+              <li><strong>2007년 주민생활지원서비스 전달체계 시행</strong> / 동사무소 → <em>동주민센터</em> / 업무범위 확대 (보건, 복지, 주거, 고용, 평생교육, 생활체육, 문화, 여가)</li>
+              <li><strong>2009년 희망복지 전달체계 개편방안</strong></li>
+              <li><strong>2010년 사회복지통합관리망(행복e음)</strong> → 부정 및 중복수급, 누락 차단</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="period">
+          <div class="period-label">
+            <div class="era">사회복지행정<br>확립기 ②</div>
+            <div class="yr">2010~</div>
+          </div>
+          <div class="period-body">
+            <ul class="dash">
+              <li><strong>2012년 희망복지지원단 설치·운영</strong> – 분절화된 지원 → <em>통합적, 맞춤형 연계 및 제공</em> 추구</li>
+              <li><strong>2013년 사회보장정보시스템 개통</strong> – 각 부처 복지사업 정보 연계 / 개인별, 가구별 복지서비스 이력 관리</li>
+              <li><strong>2015년 지역사회복지증진활동 활발</strong> – 복지 사각지대 취약계층 발굴, 민관 네트워크 구축과 협력 등</li>
+              <li><strong>2015년 사회보장정보원 출범</strong></li>
+              <li><strong>2016년 동복지허브화 추진</strong> (동주민센터 → <em>행정복지센터</em>) – 사회복지 전달체계를 동주민센터 중심으로 일원화 / 종합복지 기능 강화 / 읍·면·동 지역사회보장협의체 발족</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 기독교 -->
+    <div class="subsection" id="w2-christian">
+      <h3 class="subsection-h">※ 잠깐, 생각해볼까요? — 기독교 사회복지/교회 사회복지</h3>
+
+      <h4 class="sub-sub">기독교 사회복지(실천) 개념 정의</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th style="width:18%">학자</th><th>개념 정의</th></tr></thead>
+          <tbody>
+            <tr><td>김은수<br>(2003)</td><td>기독교 사회복지의 기본 이념은 <strong>하나님의 형상으로 창조된 인간의 본래 모습을 회복</strong>하는 것</td></tr>
+            <tr><td>박창우<br>(2012)</td><td>기독교 사회복지의 목적은 미시적으로는 인간을 <strong>하나님 형상으로 회복</strong>하는 것이고, 거시적 차원으로는 사회에 <strong>하나님 나라를 확장</strong>시키는 것임</td></tr>
+            <tr><td>양혜원<br>(2016)</td><td>기독교 사회복지실천은 <strong>기독교인 또는 기독교 기관이 기독교적 신념과 세계관을 토대</strong>로 하는 모든 사회복지실천활동을 말함</td></tr>
+            <tr><td>유장춘<br>(2002)</td><td>기독교 사회복지는 기독교적 세계관과 정신을 가진 사람 또는 기관이 <strong>기독교의 다양한 생명자원들을 동원</strong>하여 취약계층을 돕고 사회문제를 해결하며 인간의 삶의 질을 향상시키기 위해 실천하는 일체의 활동</td></tr>
+            <tr><td>이재서<br>(2013)</td><td>기독교 사회복지는 기독교인들이 <strong>성경적 원리와 정신에 따라</strong> 인간의 삶이 평안하고 만족스럽게 영위되도록 도모하는 모든 노력을 의미</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="sub-sub">교회 사회복지 개념 정의</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th style="width:18%">학자</th><th>개념 정의</th></tr></thead>
+          <tbody>
+            <tr><td>김동배<br>(1992)</td><td>교회의 <strong>목회현장은 바로 지역사회</strong></td></tr>
+            <tr><td>손병덕<br>(2010)</td><td>지역사회에 존재하는 교회는 <strong>빛으로 복음을 전파할 사명</strong>이 있고, 지역사회가 도덕적·윤리적으로 타락하지 아니하고 서로 도우면서 지역사회의 기능을 제대로 할 수 있도록 하는 <strong>소금의 역할</strong></td></tr>
+            <tr><td>유장춘<br>(2002/2010)</td><td>교회 사회사업은 <strong>교회의 원조 아래 진행되는 기술적이고 전문적인 실천</strong> / 교회의 사회복지실천은 프로그램이나 프로젝트가 아니라, <strong>그리스도인의 영성이 외연화된 생활양식</strong>이요 교회가 공동체로 살아가는 예수적 삶의 방식</td></tr>
+            <tr><td>이준우<br>(2012)</td><td>교회 사회복지실천은 <strong>복지선교(welfare mission)</strong>를 통하여 인간을 구원하고, 하나님의 뜻에 따라 그 사회 구조를 변화시키려는 <strong>사회선교 및 사회복지(social service)</strong>의 차원뿐만 아니라, 인간의 생명과 그 생명을 둘러싸고 있는 사회 및 자연환경 살리기를 포괄하는 <strong>통전적인 생명운동</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="sub-sub">일반 사회복지 vs. 기독교 사회복지</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th style="width:22%">구분</th><th class="left-h">일반 사회복지</th><th class="right-h">기독교 사회복지</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>사회복지행정의 이념</strong></td>
+              <td>
+                <ul><li>효과성</li><li>효율성</li><li>합법성</li><li>민주성</li></ul>
+              </td>
+              <td>
+                <ul>
+                  <li>눈에 보이는 효과 vs. 보이지 않는 효과</li>
+                  <li><em>99마리 양보다 잃어버린 1마리 양</em></li>
+                  <li>합법성뿐 아니라 <em>성경적 가치 합치</em></li>
+                  <li>성경적 가치 안에서 민주성</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>사회복지행정가</strong></td>
+              <td>
+                <ul>
+                  <li>사회복지행정가의 지식</li>
+                  <li>사회복지행정가의 기술</li>
+                  <li>사회복지행정가의 태도</li>
+                  <li>사회복지행정가의 책임성 (클라이언트, 사회, 전문직)</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>성경에 기반한 <em>섬김과 나눔의 정신, 디아코니아</em>, 기독교 사회복지 등</li>
+                  <li><em>낮은 자, 약한 자의 모습으로 우리 앞에 오신 예수님 영접</em> / 그리스도 안의 형제자매</li>
+                  <li>책임성 – <strong>하나님 앞에서의 책임성</strong></li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</section>
+
+
+<!-- ========================================================
+  WEEK 3
+========================================================= -->
+<section class="week" id="week3">
+  <div class="week-banner">
+    <div class="week-num">WEEK 03</div>
+    <div class="week-title">기획과 성과관리</div>
+  </div>
+
+  <!-- ===== 0. 사회복지조직 설계 ===== -->
+  <section class="section" id="w3-0">
+    <div class="section-h">
+      <span class="section-num">0</span>
+      <h2 class="section-title">사회복지조직 설계</h2>
+    </div>
+
+    <h4 class="sub-sub">※ 사회복지조직 설계의 4단계 + 성과관리체계</h4>
+
+    <div class="logic-flow" style="grid-template-columns:repeat(5,1fr)">
+      <div class="logic-node">
+        <div class="n-h">조직환경분석</div>
+        <div class="n-en">ENVIRONMENT</div>
+        <div style="font-size:12px;text-align:left">· 외부환경분석<br>· 내부환경분석<br>· SWOT 분석</div>
+      </div>
+      <div class="logic-node">
+        <div class="n-h">비전체계 수립</div>
+        <div class="n-en">VISION</div>
+        <div style="font-size:12px;text-align:left">· 미션<br>· 비전<br>· 전략 및 목표</div>
+      </div>
+      <div class="logic-node">
+        <div class="n-h">사업환경분석</div>
+        <div class="n-en">BUSINESS</div>
+        <div style="font-size:12px;text-align:left">· 외부환경분석<br>· 내부환경분석<br>· SWOT 분석</div>
+      </div>
+      <div class="logic-node">
+        <div class="n-h">사업전략 개발</div>
+        <div class="n-en">STRATEGY</div>
+        <div style="font-size:12px;text-align:left">· 사업구조<br>· 클라이언트<br>· 차별화 전략</div>
+      </div>
+      <div class="logic-node" style="border-color:var(--accent)">
+        <div class="n-h">성과관리 체계</div>
+        <div class="n-en">PERFORMANCE</div>
+        <div style="font-size:12px;text-align:left">· 조직·사업의 성과 점검, 평가<br>· 논리모형, BSC</div>
+      </div>
+    </div>
+
+    <div class="callout note">
+      <div class="callout-title">외부환경분석 도구</div>
+      <strong>PEST 분석:</strong> 정치/정책(Political), 경제(Economic), 사회(Social), 기술(Technological) — 거시적 환경뿐 아니라 지역사회, 지역 내 다른 사회복지기관 등 <em>미시적 환경</em>도 파악
+    </div>
+    <div class="callout note">
+      <div class="callout-title">내부환경분석 예시</div>
+      인적자원과 역량, 공간과 시설, 재정, 네트워크 등
+    </div>
+    <div class="callout note">
+      <div class="callout-title">SWOT 분석</div>
+      조직 내부의 <strong>강점(S), 약점(W)</strong> 요인 + 외부 환경의 <strong>기회(O), 위협(T)</strong> 요인을 종합 분석 → <em>전략 도출</em>
+    </div>
+
+    <h4 class="sub-sub">※ 기독교 사회복지시설 설립 계획서 (8단계)</h4>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th style="width:22%">단계</th><th>내용</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1. 개요</strong></td><td>시설명, 시설유형, 설립 취지</td></tr>
+          <tr><td><strong>2. 대내외 환경분석</strong></td><td>외부 환경(PEST, 지역사회), 내부 환경(자원, 역량), SWOT 분석</td></tr>
+          <tr><td><strong>3. 비전체계</strong></td><td>미션(존재이유, 해결할 문제), 비전(청사진, 해결된 결과), 전략, 목표 등</td></tr>
+          <tr><td><strong>4. 핵심사업(프로그램)</strong></td><td>주요 사업(프로그램) – 사업(프로그램)명, 배경과 필요성, 목표, 대상, 내용 등</td></tr>
+          <tr><td><strong>5. 인적자원관리 계획</strong></td><td>조직 구성 – 조직도와 역할 분장 / 인재상 및 인적자원 전략 – 채용 및 역량 개발, 동기부여 등</td></tr>
+          <tr><td><strong>6. 마케팅 및 홍보 계획</strong></td><td>마케팅 및 홍보 – 클라이언트 차원, 기부자 차원</td></tr>
+          <tr><td><strong>7. 재정관리 계획</strong></td><td>예산 계획 – 수입(보조금, 후원금, 이용자, 수익사업 등), 지출(인건비, 프로그램비 등) / 재정 확보 계획 – 재정확보 전략과 방법 (기부자 차원의 마케팅 홍보 계획과 연결)</td></tr>
+          <tr><td><strong>8. 성과관리 계획</strong></td><td>조직 및 사업 차원에서의 성과 정의, 성과측정 지표와 측정 방법, 목표량 등</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 은평종합사회복지관 실사례 (PDF p3) -->
+    <div class="callout ex" style="margin-top:16px">
+      <div class="callout-title">실사례 · 은평종합사회복지관 (감리회태화복지재단)</div>
+      <div style="margin-top:8px">
+        <p><strong>미션:</strong> "감리회태화복지재단 은평종합사회복지관은 <em>섬김과 나눔의 정신</em>으로 소외된 이웃의 삶의 질을 향상시킴으로써 <strong>하나님의 큰 평화를 실현</strong>합니다."</p>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px">
+        <div style="background:var(--paper);padding:12px;border-radius:4px;border-left:3px solid var(--accent)">
+          <div style="font-weight:700;margin-bottom:6px">은평비전 2026 · 비전 1</div>
+          <div style="font-size:13.5px;color:var(--ink-2);margin-bottom:6px">우리동네 맞춤 밀착형 복지관</div>
+          <ul class="clean" style="font-size:13px">
+            <li>동별 특화사업을 개발하고 운영하는 복지관</li>
+            <li>지역주민과 파트너가 되어 일하는 복지관</li>
+            <li>지역사회와 네트워킹을 통해 파트너십을 강화하는 복지관</li>
+          </ul>
+        </div>
+        <div style="background:var(--paper);padding:12px;border-radius:4px;border-left:3px solid var(--accent)">
+          <div style="font-weight:700;margin-bottom:6px">은평비전 2026 · 비전 2</div>
+          <div style="font-size:13.5px;color:var(--ink-2);margin-bottom:6px">조화를 이루어가는 은평공동체</div>
+          <ul class="clean" style="font-size:13px">
+            <li>신뢰를 바탕으로 협력하는 은평공동체</li>
+            <li>섬김으로 함께하는 은평공동체</li>
+            <li>일과 쉼의 조화로움을 추구하는 은평공동체</li>
+          </ul>
+        </div>
+      </div>
+      <p style="font-size:12.5px;color:var(--muted);margin-top:10px">출처: 은평종합사회복지관 (https://eunpyeong.or.kr/)</p>
+      <p style="font-size:13px;margin-top:8px">→ <strong>미션 = "존재이유"</strong>(왜 존재하는가, 신앙적 정신 + 해결할 문제), <strong>비전 = "청사진"</strong>(문제가 해결된 모습, 구체적 목표연도와 방향성)을 담는 구조.</p>
+    </div>
+  </section>
+
+  <!-- ===== 1. 기획 ===== -->
+  <section class="section" id="w3-1">
+    <div class="section-h">
+      <span class="section-num">1</span>
+      <h2 class="section-title">기획 (Planning)</h2>
+    </div>
+
+    <!-- (1) 개념·필요성 -->
+    <div class="subsection" id="w3-1-1">
+      <h3 class="subsection-h">(1) 기획의 개념과 필요성</h3>
+
+      <div class="callout def">
+        <p><strong>기획:</strong> 목표를 세우고 그 목표를 달성하기 위해 해야 할 일, 수행 방법과 시기 등을 결정하는 과정</p>
+        <ul class="clean" style="margin-top:8px">
+          <li><strong>기획(planning):</strong> 계획을 세워가는 <em>활동과 과정</em></li>
+          <li><strong>계획(plan):</strong> 기획 과정을 통해 도출된 <em>안(계획)</em></li>
+        </ul>
+      </div>
+
+      <h4 class="sub-sub">기획의 필요성</h4>
+      <ul class="clean">
+        <li><strong>효과성 및 효율성 제고</strong></li>
+        <li><strong>책무성 증진</strong></li>
+        <li><strong>사회복지기관 및 구성원의 사기 진작</strong></li>
+      </ul>
+    </div>
+
+    <!-- (2) 유형 -->
+    <div class="subsection" id="w3-1-2">
+      <h3 class="subsection-h">(2) 기획의 유형</h3>
+
+      <h4 class="sub-sub">① 기준: 조직의 위계수준</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th style="width:25%">위계 수준</th><th>기획의 유형</th></tr></thead>
+          <tbody>
+            <tr><td><strong>최고관리층</strong></td><td>조직 목표와 정책, <em>장기기획</em>, 조직 전체에 관한 기획</td></tr>
+            <tr><td><strong>중간관리층</strong></td><td>사업할당, 총괄적 사업기획, 보완적 목표</td></tr>
+            <tr><td><strong>감독관리층</strong></td><td>구체적인 사업계획, 일정표, <em>단기기획</em>, 운영기획</td></tr>
+            <tr><td><strong>관리실무자</strong></td><td>일상적 업무 및 사소한 절차에 국한된 기획</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="sub-sub">② 기준: 시간</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th style="width:25%">시간</th><th>기획의 유형</th></tr></thead>
+          <tbody>
+            <tr><td><strong>장기기획</strong></td><td>1년 이상 5년, 10년 또는 그 이상의 기간에 걸친 기획<br>· <em>외부환경의 영향</em>을 중요시, 주기적으로 목적과 목표 점검 및 재설정</td></tr>
+            <tr><td><strong>단기기획</strong></td><td>장기기획에 근거, <em>1년 미만</em>의 사업 기획<br>· 구체적이고 <em>행동 지향적</em>인 실행 방법 관련</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="sub-sub">③ 기준: 대상</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th style="width:22%">대상</th><th>기획의 유형</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>전략기획</strong></td>
+              <td>조직의 <em>정체성(미션, 비전, 가치), 방향성</em><br>· 조직의 바람직한 미래성 개발 및 이를 과업 행동으로 옮길 수 있는 계획 수립</td>
+            </tr>
+            <tr>
+              <td><strong>운영기획</strong></td>
+              <td>조직의 목표를 효과적으로 달성하기 위하여 자원을 효율적으로 사용하도록 하는 기획
+                <ul>
+                  <li><strong>자원기획:</strong> 재정기획(재정상태, 모금 등) / 시설 및 장비에 관한 기획(구매, 임대 등) / 인적자원에 관한 기획(확보와 개발, 보상, 유지관리, 노사관계 등)</li>
+                  <li><strong>프로젝트 기획</strong></li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>개인기획</strong></td>
+              <td>개인적 목표와 성취해야 할 과업 / <em>조직(기관)의 목표와 개인적 목표의 균형</em></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- (3) 과정과 평가 -->
+    <div class="subsection" id="w3-1-3">
+      <h3 class="subsection-h">(3) 기획의 과정과 평가</h3>
+
+      <h4 class="sub-sub"><span class="num-circle">1</span>계획의 작성</h4>
+      <ul class="clean">
+        <li><strong>목표와 현실의 갭(gap) 측정</strong> → 구체적 계획 수립</li>
+        <li><strong>외부환경분석</strong> – 외부환경 현황과 추이, 기회와 위협 요인 등을 체계적으로 파악 필요
+          <ul class="dash">
+            <li>(예) <strong>PEST 분석:</strong> 정치/정책(Political), 경제(Economic), 사회(Social), 기술(Technological)</li>
+            <li>거시적 환경뿐 아니라 지역사회, 지역 내 다른 사회복지기관 등 <em>미시적 환경</em>도 파악</li>
+          </ul>
+        </li>
+        <li><strong>내부환경분석</strong> – 조직 내부의 역량, 강점과 약점 등을 체계적으로 파악하여 전략 모색
+          <ul class="dash">
+            <li>(예) 인적자원과 역량, 공간과 시설, 재정, 네트워크 등</li>
+          </ul>
+        </li>
+        <li><strong>SWOT 분석</strong> – 조직 내부의 강점(S), 약점(W) 요인 + 외부환경의 기회(O), 위협(T) 요인을 종합 분석 → <em>전략 도출</em></li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">2</span>계획의 실행</h4>
+      <div class="callout def">
+        <strong>PDCA:</strong> 계획 - 실행 - 점검 및 평가 - 개선 <br>
+        <span class="kw">Plan</span> → <span class="kw">Do</span> → <span class="kw">Check</span> → <span class="kw">Act</span>
+      </div>
+
+      <p style="margin-top:14px;font-weight:700">※ 프로그램 관리기법 활용</p>
+
+      <!-- A. 간트차트 -->
+      <div class="tech-card">
+        <h4>A. 시간별 활동계획 도표 (간트 차트, Gantt Chart)</h4>
+        <ul class="clean">
+          <li><strong>시간에 대비한 전체 작업의 진행상황 점검</strong></li>
+          <li>과업 완성 시간의 단축과 여유시간 관리 가능</li>
+          <li><strong>⚠ 단점:</strong> 과업 간의 <em>연결성에 대한 파악이 어려움</em></li>
+        </ul>
+      </div>
+
+      <!-- B. PERT -->
+      <div class="tech-card">
+        <h4>B. 프로그램 평가 검토 기법 (PERT)</h4>
+        <p class="eng">Program Evaluation and Review Technique</p>
+        <ul class="clean" style="margin-top:8px">
+          <li>목표 달성의 기한을 정해놓고 설정된 <strong>주요 목표나 활동의 상호관계와 시간계획을 연결</strong>시켜 도표화 (단계별, 과업별 소요시간을 계산하여 표시)</li>
+          <li><strong>임계경로(critical path):</strong> 많은 시간이 소요되는 경로
+            <div style="font-family:'JetBrains Mono',monospace;font-size:12.5px;background:var(--line-soft);padding:6px 10px;border-radius:3px;margin-top:4px;display:inline-block">
+              ex. 15 + 2 + 3 + 4 + 6 + 20 = 50분
+            </div>
+          </li>
+          <li><strong>복선적이고 입체적인</strong> 프로그램 관리에 효율적</li>
+          <li>과업 완성시간 단축 가능</li>
+          <li>각 활동 간 <em>상관관계 파악 유용</em></li>
+        </ul>
+      </div>
+
+      <!-- C. Shed-U graph -->
+      <div class="tech-card">
+        <h4>C. 월별 활동계획 카드 (Shed-U graph)</h4>
+        <ul class="clean">
+          <li>카드 위쪽 가로에 월을 기록, 월 밑에 과업을 기록한 작은 카드를 꽂음</li>
+          <li>업무 시간에 따라 <strong>변경하여 이동시키는 데 편리</strong></li>
+          <li><strong>⚠ 단점:</strong> 업무 간 <em>상관관계를 파악하기는 어려움</em></li>
+        </ul>
+      </div>
+
+      <div class="exam-tip">
+        세 기법 비교 정리:<br>
+        · <strong>간트차트:</strong> 시간 진행상황 ↔ 과업 연결성 파악 어려움<br>
+        · <strong>PERT:</strong> 과업 상관관계·임계경로 파악 ↔ 복선적/입체적 관리 가능<br>
+        · <strong>Shed-U graph:</strong> 이동 편리 ↔ 상관관계 파악 어려움
+      </div>
+
+      <!-- 간트차트 vs PERT 실제 적용 예시 (PDF p13) -->
+      <h4 class="sub-sub">※ 간트차트 vs PERT — 동일 프로젝트 비교 예시 (조손가정 프로그램 기획)</h4>
+
+      <div class="callout ex">
+        <div class="callout-title">① 간트차트 적용 — 월별 진행상황 중심</div>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:8px">컨셉 기획~프로그램 시작: 12주(3개월) / 과업별 진행 기간을 가로 막대로 표현</p>
+        <div class="tbl-wrap">
+          <table style="font-size:13px">
+            <thead>
+              <tr>
+                <th style="width:42%">과업</th>
+                <th>4월</th><th>5월</th><th>6월</th><th>7월</th><th>8월</th><th>9월</th><th>10월</th><th>11월</th><th>12월</th>
+              </tr>
+            </thead>
+            <tbody style="text-align:center">
+              <tr><td style="text-align:left">1. 프로그램 컨셉 기획</td><td>━</td><td>━</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr><td style="text-align:left">2. 소개자료 제작 및 함께할 사람 모집</td><td></td><td>━</td><td>━</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr><td style="text-align:left">3. 프로그램 콘텐츠 및 운영 계획 세부</td><td></td><td>━</td><td>━</td><td>━</td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr><td style="text-align:left">4. 조손가정 발굴 (주민센터, 복지관 등)</td><td></td><td></td><td>━</td><td>━</td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr><td style="text-align:left">5. 봉사자 모집, 교육</td><td></td><td></td><td>━</td><td>━</td><td>━</td><td></td><td></td><td></td><td></td></tr>
+              <tr><td style="text-align:left">6. 홍보 및 모금</td><td></td><td></td><td>━</td><td>━</td><td>━</td><td></td><td></td><td></td><td></td></tr>
+              <tr><td style="text-align:left">7. 프로그램 시작 및 모니터링, 관리</td><td></td><td></td><td></td><td>━</td><td>━</td><td>━</td><td>━</td><td>━</td><td>━</td></tr>
+              <tr><td style="text-align:left">8. 추가 지원방안 기획, 발굴 및 개발</td><td></td><td></td><td></td><td></td><td>━</td><td>━</td><td>━</td><td></td><td></td></tr>
+              <tr><td style="text-align:left">9. SNS/유튜브 채널, 홍보 및 무료 확산</td><td></td><td></td><td></td><td></td><td>━</td><td>━</td><td>━</td><td>━</td><td>━</td></tr>
+              <tr><td style="text-align:left">10. 향후 발전방안 계획 (단체화/동아리화, 3개년 계획 등)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>━</td><td>━</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:12.5px;margin-top:8px">→ <strong>시간 흐름 중심</strong>으로 각 과업의 시작·종료·진행상황은 한눈에 파악 가능. 단, 어떤 과업이 어떤 과업의 선행조건인지(상관관계)는 드러나지 않음.</p>
+      </div>
+
+      <div class="callout ex">
+        <div class="callout-title">② PERT 적용 — 상관관계·임계경로 중심</div>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:8px">같은 프로젝트를 단계별 선후관계와 소요시간(te)으로 도식화 / <em>te = 예상 소요시간</em></p>
+        <div style="background:var(--line-soft);padding:14px;border-radius:6px;font-size:13px;line-height:1.8">
+          <div style="font-family:'JetBrains Mono',monospace;white-space:pre-wrap">
+시작 ─── <strong>환경분석(수요/공급)</strong> te=2
+      │
+      ├── <strong>컨셉 기획</strong> te=2 ── <strong>동역자 모집</strong> te=2 ── <strong>콘텐츠 및 운영 세부계획</strong> te=4
+      │                                                                │
+      ├── <strong>조손가정 발굴</strong> te=4 ──────────────────────────┤
+      │                                                                │
+      ├── <strong>봉사자 모집, 교육</strong> te=4 ───────────────────────┤
+      │                                                                │
+      └── <strong>홍보 및 모금</strong> te=6 ─────────────────────────── <strong>프로그램 시작 및 모니터링, 관리</strong> te=4
+          </div>
+        </div>
+        <p style="font-size:12.5px;margin-top:8px">→ 각 과업 사이의 <strong>선후관계(무엇이 무엇의 선행조건인가)</strong>와 <strong>임계경로(critical path)</strong>가 드러남. 시간 단축을 위해 집중해야 할 과업이 어느 것인지 판단 가능.</p>
+      </div>
+
+      <div class="exam-tip">
+        <strong>핵심 포인트:</strong> 동일한 프로젝트라도 <em>간트차트는 "언제 무엇을"</em>, <em>PERT는 "무엇이 무엇의 선행조건인가"</em>에 강점. 실무에서는 <strong>두 기법을 상호보완적으로 병행</strong>하는 경우가 많음.
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">3</span>계획의 평가</h4>
+      <ul class="clean">
+        <li>기획은 수립만으로는 아무런 효용 가치가 없으며, <em>평가를 거쳐 사업의 계속적인 발전에 활용</em>되어야 함</li>
+        <li>목표의 달성 여부뿐 아니라 <strong>기획에 대하여도 평가</strong>
+          <ul class="dash">
+            <li>목표는 이념에 맞게 명확한 것이었는가</li>
+            <li>목표 실현의 수단으로서 구체적으로 수립된 대책과 프로그램은 적절했는가</li>
+            <li>목표는 실현 가능하며 전 직원이 공유할 수 있는 것이었는가</li>
+            <li>계획 실행 중에 관리는 적절히 이루어졌는가</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <!-- 논리모델 -->
+    <div class="subsection" id="w3-1-4">
+      <h3 class="subsection-h">※ 논리모델 (Logic Model)</h3>
+      <p class="lead">기획한 바가 활동을 통해 성과로 이어지는 <strong>논리적인 연결관계를 도식적으로 표현</strong>한 것</p>
+
+      <div class="logic-flow">
+        <div class="logic-node">
+          <div class="n-h">투입</div>
+          <div class="n-en">Inputs</div>
+          <div style="font-size:12px">프로그램에 사용되는 모든 종류의 자원</div>
+        </div>
+        <div class="logic-node">
+          <div class="n-h">활동</div>
+          <div class="n-en">Activities</div>
+          <div style="font-size:12px">자원을 활용하여 수행하는 활동</div>
+        </div>
+        <div class="logic-node">
+          <div class="n-h">산출</div>
+          <div class="n-en">Outputs</div>
+          <div style="font-size:12px">프로그램 활동으로 나타난 <em>직접적 결과물</em></div>
+        </div>
+        <div class="logic-node">
+          <div class="n-h">성과</div>
+          <div class="n-en">Outcomes</div>
+          <div style="font-size:12px">프로그램을 통해 얻어지는 <em>단기적 효과</em></div>
+        </div>
+        <div class="logic-node" style="border-color:var(--accent);background:var(--accent-soft)">
+          <div class="n-h">영향</div>
+          <div class="n-en">Impacts</div>
+          <div style="font-size:12px"><strong>장기적</strong>으로 나타나는 <em>궁극적 성과</em></div>
+        </div>
+      </div>
+
+      <div class="callout ex">
+        <div class="callout-title">적용 예시 1 · 정신장애인 &lt;도시락 노크 사업&gt;</div>
+        <p style="font-size:13.5px;color:var(--muted)">김선주, 권순애(2015). 컨셉트맵핑과 논리모델을 이용한 프로그램 이론 구축: 정신장애인 지역사회교류 프로그램을 중심으로. 정신건강과 사회복지, 43(3), 250–278.</p>
+        <ul class="clean" style="margin-top:8px">
+          <li><strong>문제상황:</strong> B사회복귀시설 이용 정신장애인의 사회기술·대인관계 능력 저하 / 지역사회 내 실제적 변화 측정 미흡</li>
+          <li><strong>투입:</strong> 서비스대상자(정신장애인 18명, 독거어르신 25명), 서비스인력(생활관리인 5, 정신보건사회복지사 1, 자원봉사자 15, 조리원 1, 외부강사 7), 조직적 자원(조리실), 지역사회자원(독거어르신 가정, ○○복지관, 지역대학교, ○○보건소), 서비스 기간(2015.01~12), 서비스 예산(15,777천원)</li>
+          <li><strong>활동:</strong> Knocker party / 오늘은 내가 요리사 / 함께 나누어요 / 도시락 배달 / Knocker 모임 / 이미지 메이킹</li>
+          <li><strong>산출:</strong> 회차·시간 (예: 도시락 배달 주1회 2시간 총68회 34시간 등)</li>
+          <li><strong>성과:</strong> 어르신과의 신뢰감 형성 → 어르신과의 긍정적 관계 지속 → <strong>정신장애인의 사회성/사회기술 향상</strong>. (어르신과의 대인관계 방법 터득 포함)</li>
+        </ul>
+      </div>
+
+      <div class="callout ex">
+        <div class="callout-title">적용 예시 2 · 아름다운재단 '열여덟 어른' 캠페인 (2023 임팩트 보고서)</div>
+        <p style="font-size:13.5px;color:var(--muted)">아름다운재단(2023). 자립준비청년 23년 임팩트 보고서 하이라이트 – 열여덟 어른 공명하다.</p>
+        <p style="margin-top:6px"><strong>Goal:</strong> 자립준비청년들이 보통의 청년으로서 스스로, 또 함께 계속 나아가는 사회</p>
+        <ul class="clean" style="margin-top:8px">
+          <li><strong>Activities (아름다운재단의 활동 지원):</strong> 당사자 캠페이너 발굴 및 섭외 / 프로젝트 기획 및 확산 지원 / 내·외부 자원 섭외 및 연계 / 당사자 의견 개진 기획 마련</li>
+          <li><strong>Output:</strong> '공명의 첫 음' 당사자 주도적 변화의 시작 – 캠페이너 등장 13명 / 당사자가 직접 기획·운영한 프로젝트 17건 / 인식 확산 및 개선 15, 정보 생산 및 확산 5, 멘토링 및 교육 3, 커뮤니티 운영 및 네트워킹 3 / 축적·확산 콘텐츠 17종 1,280+개 조회 3백만+회 / 온오프라인 교류 자립준비청년 250+명 / 메시지 확산 내·외부 채널 55+개</li>
+          <li><strong>Outcome:</strong>
+            <ul class="dash">
+              <li>자신을 온전히 직면하고 이해함 – 자기이해 0.82↑ / 자아정체감 0.58↑ / 진로정체감 0.83↑</li>
+              <li>세상 속 자신을 다시 이해함 – 사회적 낙인 0.33↓ / 사회적 위축 0.59↓</li>
+              <li>격려와 지지 경험 / 자신을 드러낼 용기를 얻음</li>
+              <li>나와 삶에 대한 자신감 증진 – 자기효능감 0.55↑ / 자아존중감 0.75↑</li>
+              <li>타인과의 관계성 개선 – 공동체성 0.72↑ / 대인신뢰감 0.83↑</li>
+              <li>네트워크·커뮤니티 활성화</li>
+              <li>정서·심리적 자립 증진 – 자립까지의 거리 100m 중 36.3m</li>
+              <li>사회적 관심, 참여도 증진 – 개인 시민성 0.72↑</li>
+              <li>목소리를 내는 당사자 증가 – 콘텐츠 참여 10명, 댓글 당사자 53명</li>
+              <li>의제에 대한 대중의 관심 증가 – 검색량 증가 216배(4년 누적), 월평균 검색량 141배</li>
+              <li>대중의 공감·지지도 증가 – 전체 댓글 13,477건, 지지 댓글 비중 82.7%, 구독자 15,206명</li>
+              <li>대중의 직접적 참여 증가 – 기부건수 112,488회(연평균 239%), 기부금액 연평균 155%</li>
+              <li>대중의 구전을 통한 의제 확산 – 게시글 공유 501,888회 누적대비 68배</li>
+              <li>의제의 중대성 증진 – 언론 보도량 4년 대비 3.6배</li>
+              <li>당사자 영향력 확대 – 캠페이너 방송 출연 22회, 캠페이너 언론 보도 198회</li>
+              <li>정책의사결정 당사자 참여 확대 – 캠페이너 참여 정책의사결정 회의 19회</li>
+              <li>당사자 목소리의 영향력 증가 – 체감되는 목소리 크기 43dB → 95dB</li>
+            </ul>
+          </li>
+          <li><strong>Impact:</strong> 캠페이너의 변화(스스로 앞장서 목소리를 내며 변화를 이끄는 자립준비청년 등장) → 자립준비청년들의 변화(목소리가 공명하며 확산) → 사회인식 및 구조의 변화(모두를 위한 사회 변화의 방향)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2. 성과관리 ===== -->
+  <section class="section" id="w3-2">
+    <div class="section-h">
+      <span class="section-num">2</span>
+      <h2 class="section-title">성과관리</h2>
+    </div>
+
+    <!-- (1) 개념과 구성요소 -->
+    <div class="subsection" id="w3-2-1">
+      <h3 class="subsection-h">(1) 성과관리의 개념과 구성요소</h3>
+
+      <div class="callout def">
+        <p><strong>성과관리:</strong> 사회복지조직의 활동 성과에 대해 <em>투입이나 산출에 의한 성과뿐만 아니라</em> 활동을 통해 얻은 <strong>목적의 달성 정도(결과/영향)</strong>를 측정하고 이러한 정보에 기초하여 조직을 관리하고 운영하는 것</p>
+      </div>
+
+      <h4 class="sub-sub">성과관리의 구성요소</h4>
+      <div class="kw-grid">
+        <div class="kw-card"><div class="kh">전략계획</div></div>
+        <div class="kw-card"><div class="kh">운영계획</div></div>
+        <div class="kw-card"><div class="kh">성과측정</div></div>
+        <div class="kw-card"><div class="kh">성과정보의 공개와 활용</div></div>
+      </div>
+    </div>
+
+    <!-- (2) BSC -->
+    <div class="subsection" id="w3-2-2">
+      <h3 class="subsection-h">(2) 성과관리와 BSC</h3>
+
+      <div class="callout def">
+        <p><strong>BSC (Balanced Score Card, 균형성과표)</strong></p>
+        <ul class="clean" style="margin-top:8px">
+          <li><strong>Kaplan &amp; Norton(2000)</strong>에 의해 처음으로 제안</li>
+          <li>조직의 비전과 전략목표 실현을 위해 <em>재무적 성과측정 관점에만 의존하지 않고, 비재무적 성과</em>로 보다 확대하여 성과를 측정·관리</li>
+        </ul>
+      </div>
+
+      <h4 class="sub-sub">BSC 4대 관점</h4>
+      <div class="bsc-grid">
+        <div class="bsc-cell">
+          <div class="b-label">PERSPECTIVE 01 · FINANCIAL</div>
+          <div class="b-title">재무 관점</div>
+          <div class="b-body">재무적 성과, 재정자원의 성과 → <strong>기부금/후원금의 효율적 사용, 모금성과</strong> 등</div>
+        </div>
+        <div class="bsc-cell">
+          <div class="b-label">PERSPECTIVE 02 · CUSTOMER</div>
+          <div class="b-title">고객 관점</div>
+          <div class="b-body">목표 고객의 정의, 이해관계자 요구에 초점, 고객만족 → <strong>클라이언트/기부자 만족</strong></div>
+        </div>
+        <div class="bsc-cell">
+          <div class="b-label">PERSPECTIVE 03 · INTERNAL PROCESS</div>
+          <div class="b-title">내부 프로세스 관점</div>
+          <div class="b-body">조직의 목표 달성을 위한 <strong>내부 프로세스 개선과 정비</strong></div>
+        </div>
+        <div class="bsc-cell">
+          <div class="b-label">PERSPECTIVE 04 · LEARNING &amp; GROWTH</div>
+          <div class="b-title">학습과 성장 관점</div>
+          <div class="b-body">조직원들의 학습과 성장 / <strong>다른 성과를 위한 원동력</strong></div>
+        </div>
+      </div>
+
+      <h4 class="sub-sub">BSC 구조 (Niven, 2003)</h4>
+      <div class="callout note">
+        <p>미션(Mission)을 중심으로, <strong>고객 관점</strong>이 가장 상위에 위치하고(공공·비영리 기관 특성), 이를 지원하기 위해</p>
+        <ul class="clean" style="margin-top:6px">
+          <li><strong>재무적 관점 ↔ 내부업무처리 관점</strong>이 <em>전략(Strategy)</em>을 축으로 양 옆에</li>
+          <li>아래에는 <strong>학습 및 성장 관점</strong>이 자리하여 다른 관점들을 떠받침</li>
+        </ul>
+        <p style="margin-top:8px"><strong>추가 관점 (Olve et al., 1999):</strong> 성과 관점(Performance Focus, 과거) / 활동 관점(Activity Focus, 현재) / 관계 관점(Relationship Focus, 현재) / 미래 관점(Future Focus, 미래)</p>
+      </div>
+
+      <h4 class="sub-sub">BSC 적용 사례 · 공동모금회 미국 뉴잉글랜드 남동부 지부</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th style="width:20%">관점</th><th>전략 목표 (Strategic Objectives)</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>재무</strong></td>
+              <td>
+                <ul>
+                  <li><strong>외적 성장:</strong> 모금액 증가</li>
+                  <li><strong>내적 안정성:</strong> 내부수입과 비용의 균형</li>
+                  <li><strong>지역사회 개발:</strong> 지원액 증가</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>고객</strong></td>
+              <td>
+                <ul>
+                  <li><strong>고객만족도:</strong> 인식(recognition), 지원의 용이성(ease of giving)</li>
+                  <li><strong>시장성장:</strong> 고객이 관심을 갖을 수 있고 지역사회 성장에 기여하는 자원 혹은 서비스 제공</li>
+                  <li><strong>고객유지율:</strong> 서비스 결과에 대한 정보, 시기적절한·양질의 서비스 제공</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>내부업무처리</strong></td>
+              <td>
+                <ul>
+                  <li><strong>질 중심(quality-based) 내부업무처리과정:</strong> 자원 모금·분배, 지역사회개발, 정보공유, 회원가입절차, 프로그램 기획, 자원봉사자/직원 개발 및 관리, 고객서비스, 부서 간 의사소통과 관련된 업무처리과정에서의 향상</li>
+                  <li><strong>조직혁신활동:</strong> 새로운 서비스 및 프로그램에 대한 연구개발</li>
+                  <li><strong>효과적인 생산라인 유지:</strong> 기존 서비스 및 프로그램 일관적인 평가과정 개발</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>학습 및 성장</strong></td>
+              <td>
+                <ul>
+                  <li><strong>직원 생산성:</strong> 교육 및 개발, IT 도입, 팀 관리</li>
+                  <li><strong>직원 만족도:</strong> 개방적·효과적 의사소통, 자원수혜기관 직원 교육 지원, 직원 참여 및 주인의식</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:12.5px;color:var(--muted);margin-top:6px">출처: Kaplan and Kaplan(1996) / 최상미(2007). 한국 사회복지기관의 성과관리를 위한 균형성과표(BSC)의 도입 가능성에 관한 고찰. 서울도시연구, 8(4), 189–209.</p>
+
+      <div class="exam-tip">BSC 4대 관점(<strong>재무 / 고객 / 내부프로세스 / 학습과 성장</strong>)은 반드시 순서·정의·예시까지 암기. 특히 사회복지조직에서는 <em>고객(클라이언트/기부자) 관점이 상위</em>에 위치한다는 점이 포인트.</div>
+    </div>
+  </section>
+</section>
+
+
+<!-- ========================================================
+  WEEK 4-5
+========================================================= -->
+<section class="week" id="week45">
+  <div class="week-banner">
+    <div class="week-num">WEEK 04–05</div>
+    <div class="week-title">인적자원관리</div>
+  </div>
+
+  <!-- ===== 개요 ===== -->
+  <section class="section" id="w45-0">
+    <div class="section-h">
+      <span class="section-num">0</span>
+      <h2 class="section-title">인적자원관리 개요</h2>
+    </div>
+
+    <div class="callout def">
+      <p><strong>인적자원관리:</strong> 조직 목표 달성에 필요한 <em>인적자원을 확보하고 합리적으로 이용하는</em> 관리활동</p>
+    </div>
+
+    <p style="margin-top:14px">사회복지행정은 사회복지정책을 사회복지서비스로 전환·제공하는 사회복지기관의 제반 활동. 그런데 이때 사회복지기관의 활동들은 결국 <strong>"사회복지사(인적자원)"를 통해 제공</strong>되므로,</p>
+
+    <div class="callout note" style="margin-top:12px">
+      → 결국은 사회복지기관이 우수한 인적자원을 확보하고, 확보한 인적자원을 육성 및 관리하는 것은<br>
+      <strong>사회복지서비스의 질 제고</strong> / <strong>사회복지행정의 질 제고</strong> / <strong>클라이언트의 삶과 사회 변화 도모</strong>에 기여<br>
+      → 따라서 사회복지행정에 있어 <em>인적자원관리는 매우 중요</em>!
+    </div>
+  </section>
+
+  <!-- ===== 1. 인재확보 ===== -->
+  <section class="section" id="w45-1">
+    <div class="section-h">
+      <span class="section-num">1</span>
+      <h2 class="section-title">인재확보</h2>
+    </div>
+
+    <div class="lead">
+      <strong>인재확보(채용) 프로세스:</strong> 인사방침 수립 → 직무기술서/직무명세서 작성 → 모집 → 선발 → 배치와 이동
+    </div>
+
+    <div class="step-flow">
+      <div class="step"><div class="s-num">STEP 01</div><div class="s-lbl">인사방침 수립</div></div>
+      <div class="step"><div class="s-num">STEP 02</div><div class="s-lbl">직무기술서·<br>직무명세서</div></div>
+      <div class="step"><div class="s-num">STEP 03</div><div class="s-lbl">모집</div></div>
+      <div class="step"><div class="s-num">STEP 04</div><div class="s-lbl">선발</div></div>
+      <div class="step"><div class="s-num">STEP 05</div><div class="s-lbl">배치와 이동</div></div>
+    </div>
+
+    <h4 class="sub-sub">(1) 인사방침 수립</h4>
+    <ul class="clean">
+      <li>'인사'에 관한 기관의 <em>원칙과 방침, 절차, 기준 등</em>을 확립</li>
+    </ul>
+
+    <h4 class="sub-sub">(2) 직무기술서와 직무명세서</h4>
+    <ul class="clean">
+      <li><strong>직무분석:</strong> 직위에 해당하는 과업 분석 → <em>의무와 자격</em> 등을 명확히 함 / 적합한 지원자 판단의 기준</li>
+    </ul>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th style="width:28%">구분</th><th>내용</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>직무기술서<br><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--muted)">job description</span></strong></td>
+            <td><em>직무</em>의 성격과 내용, 수행방법과 절차, 작업조건 등<br>
+            <span style="color:var(--muted);font-size:13px">예시 ▸ 소속 및 직급, 직무/역할과 책임, 근무조건(근무시간, 장소, 급여, 복지 등)</span></td>
+          </tr>
+          <tr>
+            <td><strong>직무명세서<br><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--muted)">job specification</span></strong></td>
+            <td>직무를 효과적으로 수행하는 데 필요한 <em>종사자</em>의 지식, 기술, 능력<br>
+            <span style="color:var(--muted);font-size:13px">예시 ▸ 직무 개요, 자격요건, 우대사항 등</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+
+    <h4 class="sub-sub">(3) 모집</h4>
+    <ul class="clean">
+      <li><strong>공개모집</strong> — 대학/교육기관 모집, 사회복지사협회 활용, 인턴십 제도 활용, 홈페이지, 인터넷 구인등록 등</li>
+    </ul>
+
+    <h4 class="sub-sub">(4) 선발</h4>
+    <ul class="clean">
+      <li>인사방침과 충원계획, 직무분석 등이 구체화되면 그에 따라 <em>선발기준과 선발절차</em> 마련</li>
+      <li><strong>절차:</strong> 서류전형, 필기시험, 면접시험, 건강검진 등의 <em>복수의 검증과정</em></li>
+      <li><strong>정보:</strong> 인사정보로서 필요한 정보 확보, <em>인사기록으로 관리</em></li>
+      <li><strong>결정:</strong> <em>인사위원회 구성</em>을 통해 기관장뿐 아니라 중간관리자, 해당 업무 실무자의 의견 반영</li>
+    </ul>
+
+    <div class="callout ex">
+      <div class="callout-title">예시 · 초록우산 신입직원 채용 5단계</div>
+      <div class="step-flow" style="margin:8px 0 0">
+        <div class="step"><div class="s-lbl">서류전형</div></div>
+        <div class="step"><div class="s-lbl">역량검사</div></div>
+        <div class="step"><div class="s-lbl">최종면접<br>(PT과제 포함)</div></div>
+        <div class="step"><div class="s-lbl">채용건강검진 및<br>범죄전력조회</div></div>
+        <div class="step"><div class="s-lbl">최종합격</div></div>
+      </div>
+    </div>
+
+    <h4 class="sub-sub">(5) 배치와 이동</h4>
+    <ul class="clean">
+      <li>조직 내 직무 배치 / 직원 개인의 경력개발 및 인재의 가치 향상을 위해 필요시, <strong>인사이동(직무변경)</strong></li>
+      <li><strong>경력개발:</strong> 개인의 의지와 희망을 조직의 전략과 어떻게 조화시킬 것인가 / 조직에서 일하는 개인에게는 조직 속에서 어떻게 주체적으로 스스로의 업무를 설계할 것인가</li>
+      <li><strong>인사이동:</strong> 사회복지서비스의 <em>특수성(전문성)</em> / 직원의 능력, 희망 고려</li>
+    </ul>
+  </section>
+
+  <!-- ===== 2. 인재육성 ===== -->
+  <section class="section" id="w45-2">
+    <div class="section-h">
+      <span class="section-num">2</span>
+      <h2 class="section-title">인재육성</h2>
+    </div>
+
+    <div class="lead">
+      <strong>인재육성 = 직장연수 + 슈퍼비전</strong><br>
+      <span style="font-size:14px">인재육성 종류: 신규직원 오리엔테이션 + 일반직원 훈련 + 감독자 훈련(슈퍼바이저) + 관리자 훈련</span>
+    </div>
+
+    <!-- (1) 직장연수 -->
+    <div class="subsection" id="w45-2-1">
+      <h3 class="subsection-h">(1) 직장연수</h3>
+
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th style="width:32%">직장연수 종류</th><th>내용</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong>OJT</strong><br>
+                <span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--muted)">On the Job Training</span><br>
+                <em>직무를 통한 연수</em>
+              </td>
+              <td>
+                직장 상사(선배)가 <strong>직무를 통하여</strong> 부하(후배)를 지도
+                <div style="color:var(--muted);font-size:13px;margin-top:4px">(ex) 일상 내 지도 / 의도적 교육과 지도, 개별지도 / 집단지도</div>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>OFF-JT</strong><br>
+                <span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--muted)">Off the Job Training</span><br>
+                <em>직무와 분리된 연수</em>
+              </td>
+              <td>
+                직무명령에 의해 일정 기간 <strong>일상근무를 벗어나</strong> 행하는 연수
+                <div style="color:var(--muted);font-size:13px;margin-top:4px">(ex) 직장 외 연수(외부 교육, 연수, 견학, 교류 등), 직장 내 학습회, 연구회 등</div>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>SDS</strong><br>
+                <span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--muted)">Self Development System</span><br>
+                <em>자기계발 원조 제도</em>
+              </td>
+              <td>
+                직원의 <strong>자주적인 자기계발 활동</strong>을 조직, 지원
+                <div style="color:var(--muted);font-size:13px;margin-top:4px">(ex) 자기계발에 따른 경제적 지원, 시간적 지원, 개인의 학습과 연구 장려 등</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- (2) 슈퍼비전 -->
+    <div class="subsection" id="w45-2-2">
+      <h3 class="subsection-h">(2) 슈퍼비전</h3>
+      <p style="color:var(--muted);font-size:14px;margin-bottom:12px;font-style:italic">※ 위로부터의 통찰과 감독</p>
+
+      <div class="kw-grid">
+        <div class="kw-card">
+          <div class="kh">① 행정적 슈퍼비전</div>
+          <div class="kd">조직 운영에 필요한 행위<br><span style="color:var(--muted);font-size:12.5px">(ex) 업무 과정에서 <em>조직의 비전/미션에 근거한 조언과 지도</em></span></div>
+        </div>
+        <div class="kw-card">
+          <div class="kh">② 교육적 슈퍼비전</div>
+          <div class="kd"><em>사례회의와 같이 구체적인 사례를 통해 교육</em> → 실천방법 점검, 개선 및 전문성 향상</div>
+        </div>
+        <div class="kw-card">
+          <div class="kh">③ 지지적 슈퍼비전</div>
+          <div class="kd"><em>소진, 스트레스 등 정신적 과제</em>에 대응하기 위한 행위<br><span style="color:var(--muted);font-size:12.5px">(ex) 경청, 공감, 지지, 격려</span></div>
+        </div>
+        <div class="kw-card">
+          <div class="kh">④ 집단 슈퍼비전</div>
+          <div class="kd">행정적, 교육적, 지지적 슈퍼비전을 <em>일대일이 아닌 집단</em>으로 실시</div>
+        </div>
+      </div>
+
+      <p style="margin-top:14px">→ <strong>사회복지 분야에서 슈퍼비전이 강조되는 이유:</strong> <em>"유일하게 올바른 해결"이란 존재하지 않기 때문</em></p>
+    </div>
+  </section>
+
+  <!-- ===== 3. 리더십 ===== -->
+  <section class="section" id="w45-3">
+    <div class="section-h">
+      <span class="section-num">3</span>
+      <h2 class="section-title">리더십</h2>
+    </div>
+
+    <!-- 개념 -->
+    <div class="subsection" id="w45-3-1">
+      <h3 class="subsection-h">리더십의 개념</h3>
+
+      <div class="callout def">
+        <p><strong>리더십</strong>은 <em>직위와 능력</em>의 두 차원에서 개념 정의</p>
+        <ul class="clean" style="margin-top:8px">
+          <li><strong>'직위'로서의 리더십:</strong> 어떤 상황을 통제할 책임을 지며 <em>지도하고 관리하는 직위</em></li>
+          <li><strong>'능력'으로서의 리더십:</strong> 다른 사람과의 관계에 영향을 끼쳐서 <em>자신을 따라오도록 하는 재능이나 기술</em></li>
+        </ul>
+      </div>
+
+      <p style="margin-top:14px">→ 따라서 리더십은 조직의 목표 달성을 위해 개인이나 집단을 조정하는 기술과 과정, 조직의 목표를 설정·제시하여 <strong>조직 성원들이 그 방향으로 가도록 지지하고 자극하는 것</strong>으로 이해할 수 있음</p>
+
+      <h4 class="sub-sub">리더십에 포함되어야 하는 요소</h4>
+      <div class="kw-grid" style="grid-template-columns:repeat(5,1fr)">
+        <div class="kw-card" style="text-align:center"><div class="kh">지속성</div></div>
+        <div class="kw-card" style="text-align:center"><div class="kh">시간관리</div></div>
+        <div class="kw-card" style="text-align:center"><div class="kh">타협</div></div>
+        <div class="kw-card" style="text-align:center"><div class="kh">관대함</div></div>
+        <div class="kw-card" style="text-align:center"><div class="kh">창의성</div></div>
+      </div>
+    </div>
+
+    <!-- 이론 -->
+    <div class="subsection" id="w45-3-2">
+      <h3 class="subsection-h">리더십 이론</h3>
+
+      <h4 class="sub-sub"><span class="num-circle">1</span>자질이론 — <em>리더십과 관련된 성격적 특성을 강조</em></h4>
+      <ul class="clean">
+        <li><strong>Barnard:</strong> 활력과 인내성, 결단력, 설득력, 책임성, 지적 능력</li>
+        <li><strong>Stogdill:</strong> 신체적 특성, 사회적 배경, 지능, 성격, 과업 관련 특성, 사회적 특성</li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">2</span>행위이론 — <em>리더의 행동을 강조</em></h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th style="width:22%">이론</th><th style="width:45%">구분</th><th>연구 결과</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>오하이오 연구</strong></td>
+              <td><strong>구조주도 행동</strong>(업무, 성과 등)과 <strong>배려 행동</strong>(신뢰, 지원 등)으로 구분</td>
+              <td><em>Both</em> (둘 다 필요)</td>
+            </tr>
+            <tr>
+              <td><strong>미시간 연구</strong></td>
+              <td><strong>직무중심적 리더십</strong>과 <strong>직원중심적 리더십</strong>으로 구분</td>
+              <td><em>직원중심적 리더십 최적</em></td>
+            </tr>
+            <tr>
+              <td><strong>관리격자 이론</strong></td>
+              <td><strong>산출에 대한 관심</strong>(수평축)과 <strong>인간에 대한 관심</strong>(수직축)</td>
+              <td><em>팀형(9.9) 최적</em></td>
+            </tr>
+            <tr>
+              <td><strong>PM 이론</strong></td>
+              <td><strong>P 기능</strong>(Performance, 성과)과 <strong>M 기능</strong>(Maintenance, 조정)</td>
+              <td><em>PM형 최적</em> (PM &gt; pM = Pm &gt; pm)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+
+      <h4 class="sub-sub"><span class="num-circle">3</span>상황이론 — <em>상황에 따라 리더의 능력이나 가치 달리 평가</em> / 리더의 행태, 자질도 달라짐</h4>
+      <ul class="clean">
+        <li><strong>Fiedler:</strong> <em>과업지향적 리더십</em>과 <em>관계지향적 리더십</em> → 상황변수: <strong>리더-부하 관계, 과업구조, 리더의 권력</strong></li>
+        <li><strong>House:</strong> 상황에 따라 <em>목표달성 경로</em> 달라짐 (<strong>지시적 · 지원적 · 성취지향적 · 참여적</strong> 리더십)</li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">4</span>변혁적 리더십 — <em>기존과 달리 조직 외부로 눈을 돌려 기관 자체를 변혁하기 위한 대응</em></h4>
+      <ul class="clean">
+        <li><strong>특징:</strong> 카리스마성, 개별적인 배려성, 지적인 자극, 동기부여의 고무</li>
+        <li>변혁적 리더는 종사자들의 <em>신념과 요구, 가치를 변화</em>시켜 새로운 기회를 창출하기 위해 종사자들의 <strong>높은 이상과 도덕적 가치에 호소</strong>하여 의식까지 변화시키려 함</li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">5</span>서번트 리더십 — <em>타인을 위한 봉사에 초점</em> / 종사자와 고객의 욕구를 만족시키기 위해 헌신하는 리더십</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th style="width:20%">구분</th><th class="left-h">전통적 리더</th><th class="right-h">서번트 리더</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>주된 관심</strong></td><td>업무의 결과, 추진 과정과 방법</td><td>업무 수행 시 장애 요인, 필요한 <em>지원과 코칭</em></td></tr>
+            <tr><td><strong>리더의 가치</strong></td><td>자기중심적 기준에 의한 <em>지시와 감독</em></td><td>믿고 수용하며 <em>개방적 가치를 통한 코칭</em></td></tr>
+            <tr><td><strong>종사자</strong></td><td>시켜서 결과를 만들어내는 대상</td><td><em>도와줘야 할 성공과 성장의 대상</em></td></tr>
+            <tr><td><strong>관계</strong></td><td>복종, 리더의 이미지</td><td>존중, 관심, 공동체</td></tr>
+            <tr><td><strong>생산성</strong></td><td>양적 척도(시간, 비용, 생산량), 결과 중심 사고</td><td>자발적 행동, <em>권한위임</em></td></tr>
+            <tr><td><strong>평가</strong></td><td>최종 결과 중심, 재무적 성과 중심 평가</td><td>노력 정도에 대한 평가, <em>개개인의 성장 중요시</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">6</span>슈퍼리더십 — <em>모두가 자기 자신의 리더가 되도록 지원하는 리더십</em> (Sims &amp; Manz)</h4>
+      <ul class="clean">
+        <li>리더가 먼저 <strong>셀프리더가 되고 셀프리더십의 모델</strong>이 되기</li>
+        <li><strong>목표설정, 긍정적 사고</strong></li>
+        <li><strong>보상과 건설적 질책</strong>에 의한 셀프리더십 개발, 팀워크를 통한 셀프리더십 증진 및 <em>셀프리더십 문화 촉진</em></li>
+        <li>→ 국내 다수의 연구에서 슈퍼리더십의 효과 검증 / <strong>21세기 리더십</strong>으로 빠르게 성장, 확산</li>
+      </ul>
+    </div>
+
+    <!-- 유형·수준 -->
+    <div class="subsection" id="w45-3-3">
+      <h3 class="subsection-h">리더십 유형</h3>
+
+      <div class="three-col">
+        <div class="tc-card">
+          <h5>지시형</h5>
+          <div class="tc-sec">
+            <div class="tc-sec-t">특징</div>
+            <ul class="dash">
+              <li>명령과 복종 강조 (독선적 지도자)</li>
+              <li>보상–처벌의 연속선에서 통제, 관리</li>
+            </ul>
+          </div>
+          <div class="tc-sec">
+            <div class="tc-sec-t">장점</div>
+            <ul class="dash">
+              <li>통제와 조정 용이</li>
+              <li>정책 해석과 집행의 일관성</li>
+              <li>신속한 의사결정 / 위기 시 기여</li>
+            </ul>
+          </div>
+          <div class="tc-sec">
+            <div class="tc-sec-t">단점</div>
+            <ul class="dash">
+              <li>조직원 사기 저하 가능</li>
+              <li>적대감, 소외감, 경직성 초래</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tc-card">
+          <h5>참여형</h5>
+          <div class="tc-sec">
+            <div class="tc-sec-t">특징</div>
+            <ul class="dash">
+              <li>민주적 리더십</li>
+              <li>결정 과정에 조직원 참여</li>
+            </ul>
+          </div>
+          <div class="tc-sec">
+            <div class="tc-sec-t">장점</div>
+            <ul class="dash">
+              <li>조직원들의 동기와 사명감 증진</li>
+              <li>인간의 가치와 신뢰, 개방성 형성</li>
+              <li>개방적 의사소통</li>
+            </ul>
+          </div>
+          <div class="tc-sec">
+            <div class="tc-sec-t">단점</div>
+            <ul class="dash">
+              <li>시간이 걸림 (의견을 묻고 참여)</li>
+              <li>긴급한 결정을 해야 할 때 어려움</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tc-card">
+          <h5>자유형</h5>
+          <div class="tc-sec">
+            <div class="tc-sec-t">특징</div>
+            <ul class="dash">
+              <li>방임적 리더십</li>
+              <li>대부분의 의사결정권을 위임</li>
+            </ul>
+          </div>
+          <div class="tc-sec">
+            <div class="tc-sec-t">장점</div>
+            <ul class="dash">
+              <li>조직원들 스스로 목표 수립, 계획</li>
+              <li>조직원들이 의사결정 / 리더는 자문</li>
+              <li>전문가 중심 조직에 적합할 수 있음</li>
+            </ul>
+          </div>
+          <div class="tc-sec">
+            <div class="tc-sec-t">단점</div>
+            <ul class="dash">
+              <li>계획, 지휘, 조정 및 통제 어려움</li>
+              <li>갈등이 생겨도 해결 어려움 / 혼란</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subsection-h" style="margin-top:30px">리더십의 수준</h3>
+
+      <ul class="clean">
+        <li><strong>① 최고관리층의 리더십:</strong> <em>내부 운영의 지시와 조정, 환경과의 관계 확립</em>
+          <ul class="dash">
+            <li>조직의 기본 방향과 임무 설정, 과업 수행 서비스 기술 설정, 내부 구조의 발전과 유지, 변화와 혁신</li>
+          </ul>
+        </li>
+        <li><strong>② 중간관리층의 리더십:</strong> <em>수직적·수평적 연결의 기술</em>, 직원 개개인의 욕구를 조직 목표에 통합시키는 기술</li>
+        <li><strong>③ 지도감독층의 리더십:</strong> 실천 기술과 지식, <em>형평성 유지 기술</em></li>
+      </ul>
+
+      <div class="skill-matrix">
+        <div class="sm-h"></div>
+        <div class="sm-h">지도감독층</div>
+        <div class="sm-h">중간관리층</div>
+        <div class="sm-h">최고경영층</div>
+
+        <div class="sm-label">전문적 기술<br><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:400;color:var(--muted)">Technical Skills</span></div>
+        <div class="sm-cell tech"></div>
+        <div class="sm-cell tech"></div>
+        <div class="sm-cell tech"></div>
+
+        <div class="sm-label">인간관계 기술<br><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:400;color:var(--muted)">Human Relations Skills</span></div>
+        <div class="sm-cell human"></div>
+        <div class="sm-cell human"></div>
+        <div class="sm-cell human"></div>
+
+        <div class="sm-label">개념적 기술<br><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:400;color:var(--muted)">Conceptual Skills</span></div>
+        <div class="sm-cell concept"></div>
+        <div class="sm-cell concept"></div>
+        <div class="sm-cell concept"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4. 동기부여 ===== -->
+  <section class="section" id="w45-4">
+    <div class="section-h">
+      <span class="section-num">4</span>
+      <h2 class="section-title">동기부여</h2>
+    </div>
+
+    <!-- 과정 -->
+    <div class="subsection" id="w45-4-1">
+      <h3 class="subsection-h">동기부여 과정</h3>
+
+      <div class="motiv-flow">
+        <div class="mf-node">
+          <div class="mfh">동기</div>
+          <div class="mfd">욕구, 결핍, 기대감</div>
+        </div>
+        <div class="mf-node">
+          <div class="mfh">행동</div>
+          <div class="mfd">능력, 노력, 목표지향</div>
+        </div>
+        <div class="mf-node">
+          <div class="mfh">성과</div>
+          <div class="mfd"></div>
+        </div>
+        <div class="mf-node">
+          <div class="mfh">보상·인정<br>또는 벌</div>
+          <div class="mfd"></div>
+        </div>
+        <div class="mf-node">
+          <div class="mfh">만족감</div>
+          <div class="mfd">(좌절)</div>
+        </div>
+      </div>
+
+      <div class="motiv-ctx">
+        <div><strong>조직변수</strong>구조, 리더십, 집단 유인 등</div>
+        <div><strong>개인특성</strong>성격, 지각, 태도, 학습 등</div>
+      </div>
+    </div>
+
+    <!-- 이론 9가지 -->
+    <div class="subsection" id="w45-4-2">
+      <h3 class="subsection-h">동기부여 이론</h3>
+
+      <h4 class="sub-sub"><span class="num-circle">1</span>5단계 욕구이론 (Maslow)</h4>
+      <div class="pyramid">
+        <div class="lv lv-1">생리적 욕구</div>
+        <div class="lv lv-2">안전의 욕구</div>
+        <div class="lv lv-3">소속(애정)의 욕구</div>
+        <div class="lv lv-4">존경의 욕구</div>
+        <div class="lv lv-5">자아실현</div>
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">2</span>ERG 이론 (Alderfer)</h4>
+      <div class="erg-stack">
+        <div class="erg-row erg-g"><strong>성장욕구 (G)</strong><small>Growth</small></div>
+        <div class="erg-row erg-r"><strong>관계욕구 (R)</strong><small>Relatedness</small></div>
+        <div class="erg-row erg-e"><strong>존재욕구 (E)</strong><small>Existence</small></div>
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">3</span>동기-위생 이론 (Herzberg)</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th class="left-h">동기유발요인 (직무만족)</th><th class="right-h">위생요인 (불만 초래)</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <ul>
+                  <li>직무 달성감</li>
+                  <li>성취에 대한 인정</li>
+                  <li>직무 자체</li>
+                  <li>증대되는 책임성</li>
+                  <li>능력과 지식의 신장</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>기업 정책과 경영</li>
+                  <li>기술적 감독</li>
+                  <li>봉급</li>
+                  <li>작업 조건</li>
+                  <li>인간 상호 관계, 감독자</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">4</span>성취동기 이론 (McClelland)</h4>
+      <div class="kw-grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="kw-card">
+          <div class="kh">권력욕구</div>
+          <div class="kd">통제력을 행사하거나 행동에 영향을 미치는 욕구 / 지도자로서 일 추구, 고압적, 자기중심적</div>
+        </div>
+        <div class="kw-card">
+          <div class="kh">친화욕구</div>
+          <div class="kd">타인과 우호적이고 따뜻한 관계를 유지하려는 욕구 / 친밀감, 사회적 관계, 타인의 감정 중시</div>
+        </div>
+        <div class="kw-card">
+          <div class="kh">성취욕구</div>
+          <div class="kd">우수한 결과를 얻기 위해 높은 기준을 설정하고 달성하고자 하는 욕구 / 도전적 문제해결 선호</div>
+        </div>
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">5</span>공정성 이론 (Adams)</h4>
+      <ul class="clean">
+        <li>행동을 일으키는 요인뿐 아니라 <em>행동 유형의 과정, 방향, 선택</em>에도 관심을 갖는 이론</li>
+        <li><strong>보상 배분의 공정성</strong>과 직무 만족 유지</li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">6</span>기대 이론 (Vroom)</h4>
+      <ul class="clean">
+        <li>동기부여는 어떤 사람이 활동에 거는 <em>기대가치</em>와 그의 <em>목표가 성취될 수 있다고 믿는 인지된 확률</em>의 산물</li>
+        <li><strong>유의성(가치성) × 기대감</strong>
+          <ul class="dash">
+            <li><strong>유의성(가치성):</strong> 직무의 결과에 대해 개인이 부여하는 가치 / <em>특정 성과에 대한 선호도</em></li>
+            <li><strong>기대감:</strong> 특정 행위 또는 노력이 <em>특정한 성과를 가져오리라는 가능성</em>과 관련된 믿음</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">7</span>X, Y 이론 (McGregor)</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th class="left-h">X 이론 (전통적 인간관)</th><th class="right-h">Y 이론 (현대적 인간관)</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <ul>
+                  <li>본래 태만하고 가능한 한 일을 회피함</li>
+                  <li>야망이 없고 책임지기를 싫어함</li>
+                  <li>이기적이며 창의력이 부족함</li>
+                  <li>변화에 저항함</li>
+                  <li>자발적 동기부여로는 한계</li>
+                  <li>생리적, 안전적 수준에서 동기부여</li>
+                  <li><strong>통제와 지시 중심</strong></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>일을 놀이와 같이 자연스럽게 생각함</li>
+                  <li>목표 달성을 위해 자기통제가 가능함</li>
+                  <li>수동적인 성향을 지닌 것은 아님</li>
+                  <li>변화에 저항적으로만 반응하진 않음</li>
+                  <li>친화, 자존, 자기실현 수준의 동기부여</li>
+                  <li><strong>자율성에 호소</strong></li>
+                  <li>상상력, 창의성 발휘할 수 있는 기회</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="sub-sub"><span class="num-circle">8</span>Z 이론 (Ouchi)</h4>
+      <ul class="clean">
+        <li>구성원 간 <em>정신적 조화</em>를 이루는 <strong>동료 조직</strong>
+          <ul class="dash">
+            <li>상호 신뢰감</li>
+            <li>상호 인간관계 민감성</li>
+            <li>친밀감</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4 class="sub-sub"><span class="num-circle">9</span>관리시스템 이론 (Likert)</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th style="width:16%">시스템</th><th>내용</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>시스템 1</strong></td>
+              <td>
+                <ul>
+                  <li><em>과업지향적, 독재적인 관리유형</em></li>
+                  <li>처벌, 불이익 vs. 보상 / 생리적 욕구, 안전욕구 차원의 욕구 충족</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>시스템 2</strong></td>
+              <td>
+                <ul>
+                  <li>하위자들에게 일종의 신뢰감 but <em>대부분의 의사결정은 최고경영층</em></li>
+                  <li>동기부여를 위하여 보수, 처벌 등이 사용</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>시스템 3</strong></td>
+              <td>
+                <ul>
+                  <li>하위자들에게 <em>실질적 신뢰감</em> / 거시적이고 중요한 결정은 최고경영층</li>
+                  <li>낮은 계층의 구체적 결정은 하위자들 / <strong>통제 권한의 상당 부분이 위임</strong></li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>시스템 4</strong></td>
+              <td>
+                <ul>
+                  <li>하위자를 <em>전적으로 신뢰</em> / 원활하고 통합적인 의사소통</li>
+                  <li>구성원들의 <strong>적극적 참여와 관여</strong> → 이를 통한 동기부여</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- 사회복지조직 적용 -->
+    <div class="subsection" id="w45-4-3">
+      <h3 class="subsection-h">사회복지조직에서의 동기부여</h3>
+
+      <div class="kw-grid">
+        <div class="kw-card">
+          <div class="kh">업무상의 동기부여</div>
+          <div class="kd">전문성 발휘의 기회 / 전체로서의 과업수행 기회 및 성취감 / 과업의 의미와 중요성 공감 등</div>
+        </div>
+        <div class="kw-card">
+          <div class="kh">과업환경상의 동기부여</div>
+          <div class="kd">물리적 환경(작업환경)의 개선 / 문화적 환경(조직문화, 기관 분위기) 등</div>
+        </div>
+        <div class="kw-card">
+          <div class="kh">인사관리상의 동기부여</div>
+          <div class="kd">신분보장 / 안정적인 보수체계(보수의 형평성) / 적재적소의 인력배치 / 교육훈련의 기회 등</div>
+        </div>
+        <div class="kw-card">
+          <div class="kh">개인적 특성상의 동기부여</div>
+          <div class="kd">개인의 취미와 여가활동 보장, 가정환경 고려 / 성격유형 고려 / 직무와 개인의 능력, 희망의 조화 등</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5. 갈등관리 ===== -->
+  <section class="section" id="w45-5">
+    <div class="section-h">
+      <span class="section-num">5</span>
+      <h2 class="section-title">갈등관리</h2>
+    </div>
+
+    <h3 class="subsection-h">갈등의 개념과 원인</h3>
+
+    <div class="callout def">
+      <p><strong>갈등:</strong> <em>희소자원이나 업무의 불균형 배분</em> 또는 <em>목표, 가치, 인지 등의 차이</em>로 인해서 개인, 집단, 조직의 심리, 행동 또는 그 양면에 나타나는 <strong>대립적 상호작용</strong></p>
+    </div>
+
+    <h4 class="sub-sub">갈등의 원인 (Moore)</h4>
+    <ol class="clean">
+      <li><strong>관계상의 문제</strong> — 감정, 인식, 의사소통, 반복적인 부정적 행동</li>
+      <li><strong>가치상의 갈등</strong></li>
+      <li><strong>정보의 불일치</strong></li>
+      <li><strong>구조적 문제</strong></li>
+      <li><strong>이해상의 갈등</strong></li>
+    </ol>
+
+    <h3 class="subsection-h" style="margin-top:30px">갈등 수준과 조직 유효성</h3>
+
+    <div class="conflict-graph">
+      <div class="cg-col low">
+        <div class="cge">LEVEL · LOW</div>
+        <div class="cgh">낮음</div>
+        <div style="color:var(--accent);font-weight:600">역기능적</div>
+        <div style="margin-top:6px;font-size:12.5px;color:var(--ink-soft)">무사안일, 침체,<br>의욕상실</div>
+        <div style="margin-top:6px;font-size:12px;color:var(--muted)">조직 유효성 <strong>낮음</strong></div>
+      </div>
+      <div class="cg-col mid">
+        <div class="cge">LEVEL · IDEAL</div>
+        <div class="cgh">이상적</div>
+        <div style="color:var(--green);font-weight:600">순기능적</div>
+        <div style="margin-top:6px;font-size:12.5px;color:var(--ink-soft)">환경변화 신속 적응,<br>창의적, 활발한 문제해결,<br>목표달성 적극</div>
+        <div style="margin-top:6px;font-size:12px;color:var(--muted)">조직 유효성 <strong>높음</strong></div>
+      </div>
+      <div class="cg-col high">
+        <div class="cge">LEVEL · HIGH</div>
+        <div class="cgh">높음</div>
+        <div style="color:var(--accent);font-weight:600">역기능적</div>
+        <div style="margin-top:6px;font-size:12.5px;color:var(--ink-soft)">혼란, 분열,<br>상호조정 결여,<br>목적의식 결여</div>
+        <div style="margin-top:6px;font-size:12px;color:var(--muted)">조직 유효성 <strong>낮음</strong></div>
+      </div>
+    </div>
+
+    <h3 class="subsection-h" style="margin-top:30px">갈등관리 전략과 방법</h3>
+
+    <h4 class="sub-sub"><span class="num-circle">1</span>갈등예방 전략</h4>
+    <ul class="clean">
+      <li>아직 갈등이 발생하지 않았지만 <em>앞으로 발생할 가능성이 있는 갈등을 미연에 발견, 방지</em></li>
+      <li>갈등의 원천 진단 / 개방적 의사소통 / 합리적 문제해결 방법 습득 / 인간관계 교육과 훈련 등</li>
+    </ul>
+
+    <h4 class="sub-sub"><span class="num-circle">2</span>갈등적응 전략</h4>
+    <ul class="clean">
+      <li>현재 조직 내 갈등 상황이나 그 원천을 근본적으로 변동시키지 않고, <em>사람들이 적응하도록 만드는 전략</em></li>
+      <li>상호협력과 타협 협상을 통해 갈등 해결 / 갈등 중재 또는 해결방법 교육훈련 / 갈등관리 조직 설치 등</li>
+    </ul>
+
+    <h4 class="sub-sub"><span class="num-circle">3</span>갈등조장 전략</h4>
+    <ul class="clean">
+      <li>조직의 효과성 제고를 위해 <em>순기능적 갈등을 조장</em>할 필요성이 있을 때 사용하는 전략</li>
+      <li>구성원 간 경쟁 유도 분위기 / 토론 기회 조장 / 조직구조 변경이나 기능적 조직단위 확대 / 의사소통 경로 변경 등</li>
+    </ul>
+
+  </section>
+
+  <!-- ===== 6. 조직몰입 ===== -->
+  <section class="section" id="w45-6">
+    <div class="section-h">
+      <span class="section-num">6</span>
+      <h2 class="section-title">조직몰입</h2>
+    </div>
+
+    <h3 class="subsection-h">몰입의 이론적 배경</h3>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th style="width:22%">이론</th><th>내용</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>인지부조화 이론</strong></td>
+            <td>두 개의 인지가 서로 모순이 되어 대립 → 이러한 <em>부조화 상태를 없애고자 노력</em>, 곧 몰입</td>
+          </tr>
+          <tr>
+            <td><strong>교환 이론</strong></td>
+            <td>조직의 <em>유인</em>(ex. 임금, 승진, 직무 안정성)과 <em>개인 공헌</em>(ex. 시간, 노력)의 교환으로 몰입</td>
+          </tr>
+          <tr>
+            <td><strong>부수적 투자 이론</strong></td>
+            <td>개인이나 조직에 관련된 이해관계 요소들, 즉 <em>부수적 투자들이 개인으로 하여금 몰입</em>하게 함</td>
+          </tr>
+          <tr>
+            <td><strong>역할갈등 이론</strong></td>
+            <td>역할기대와 역할행동의 <em>불일치 → 역할갈등</em> / 역할기대와 역할행동 <em>일치 → 몰입</em></td>
+          </tr>
+          <tr>
+            <td><strong>준거집단 이론</strong></td>
+            <td><strong>준거집단</strong>(자신을 이해하고 태도를 결정하며 가치를 함께 하는 사회단위)(ex. 가족, 친구)<br>→ 개인의 지위를 결정하는 것, 조직에 대한 몰입을 결정하는 것은 <em>준거집단에 달려있음</em></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="subsection-h" style="margin-top:30px">몰입의 구성요소</h3>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th style="width:18%">학자</th><th style="width:22%">구성요소</th><th>내용</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="2"><strong>Staw &amp;<br>Salancik</strong></td>
+            <td><strong>태도적 몰입</strong></td>
+            <td>구성원이 자신을 근무 조직과 <em>정서적으로 동일시하는 정도</em></td>
+          </tr>
+          <tr>
+            <td><strong>행위적 몰입</strong></td>
+            <td>구성원이 조직에 대한 자신의 <em>소속 지위를 지속하려는 정도</em></td>
+          </tr>
+          <tr>
+            <td rowspan="3"><strong>Allen &amp;<br>Meyer</strong></td>
+            <td><strong>정서적 몰입</strong></td>
+            <td>구성원의 조직에 대한 <em>충성 정도, 애착, 조직 멤버십 유지하려는 욕구</em> 등</td>
+          </tr>
+          <tr>
+            <td><strong>계속적 몰입</strong></td>
+            <td>구성원이 <em>자기 이해관계에 기초</em> / <strong>남아있음의 이익 &gt; 이직함으로 얻는 이익</strong></td>
+          </tr>
+          <tr>
+            <td><strong>규범적 몰입</strong></td>
+            <td>조직에 남는 것이 <em>도덕적으로 옳은 것</em>이라고 생각하는 것</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </section>
+</section>
+
+
+<!-- ========================================================
+  WEEK 6-7
+========================================================= -->
+<section class="week" id="week67">
+  <div class="week-banner">
+    <div class="week-num">WEEK 06–07</div>
+    <div class="week-title">마케팅 / 재정관리 / 회계</div>
+  </div>
+
+  <!-- ===== 1. 사회복지조직의 마케팅 ===== -->
+  <section class="section" id="w67-1">
+    <div class="section-h">
+      <span class="section-num">1</span>
+      <h2 class="section-title">사회복지조직의 마케팅</h2>
+    </div>
+
+    <!-- (1) 마케팅의 개념 -->
+    <div class="subsection" id="w67-1-1">
+      <h3 class="subsection-h">(1) 마케팅의 개념</h3>
+
+      <div class="callout def">
+        <p><strong>마케팅:</strong> <em>시장에서 가치를 창출</em>하고 기본적 <em>욕구와 수요를 충족</em>시키고자 <strong>교환 및 관계를 촉진</strong>하는 모든 활동</p>
+      </div>
+
+      <h4 class="sub-sub">Kotler (1980: 10)의 마케팅 정의 6가지</h4>
+      <ol class="clean">
+        <li>분석, 계획, 집행 그리고 조정을 포함하는 <em>체계적인 과정</em></li>
+        <li>욕구 충족을 위해 <em>면밀하게 짜인 프로그램</em>을 통해 진행</li>
+        <li>선정된 <strong>표적시장</strong>을 대상으로 진행</li>
+        <li>효과적인 시장 공략을 통해 <em>조직의 생존과 건전한 유지</em>를 도움</li>
+        <li>판매장의 입장보다는 <em>표적시장의 욕구에 따른</em> 조직의 공략 체계에 의존</li>
+        <li><strong>마케팅 믹스(marketing mix: 여러 마케팅 전략의 집합체)</strong>를 이용</li>
+      </ol>
+
+      <h4 class="sub-sub" id="w67-1-1-core">마케팅의 핵심요소 4가지</h4>
+
+      <div class="kw-grid">
+        <div class="kw-card">
+          <div class="kh">① 소비자 욕구와 수요</div>
+          <div class="kd">
+            · 생존을 위해 갖추어야 하는 것들(의식주, 안전, 소속감, 자존감 등)이 <em>결핍</em>되었다고 느낄 때 <strong>"욕구"</strong><br>
+            · 특정 제품이나 서비스에 대한 욕구가 <em>구매의사와 능력에 의해 뒷받침</em>될 때 <strong>"수요"</strong><br>
+            · <strong>욕구 → 수요 → 구매</strong>로 이어지므로, 소비자의 욕구와 수요 이해는 마케팅 전략 수립의 핵심
+          </div>
+        </div>
+        <div class="kw-card">
+          <div class="kh">② 소비자 만족과 가치</div>
+          <div class="kd">
+            · 제품이나 서비스를 통해 <em>욕구와 수요 충족</em> → 만족과 가치<br>
+            · 제품이나 서비스가 <strong>고객의 기대와 일치</strong>할 때 만족과 가치, BUT 기대에 미치지 못할 때 <em>불만</em>
+          </div>
+        </div>
+        <div class="kw-card">
+          <div class="kh">③ 교환</div>
+          <div class="kd">
+            · 바람직한 목적물을 획득하고, 그 대신에 상대방에게 어떤 것을 제공하는 행위<br>
+            · 교환 이전보다 더 나은 상태를 제시해줄 수 있을 때, 실제 교환 → <strong>교환은 가치를 창조하는 과정</strong>
+          </div>
+        </div>
+        <div class="kw-card">
+          <div class="kh">④ 시장</div>
+          <div class="kd">
+            · 제품이나 서비스의 <em>실제 또는 잠재적 구매자들의 집합</em><br>
+            · 마케팅을 통해 시장 선정 &amp; 시장의 욕구와 수요를 파악 → 그에 부합하는 제품과 서비스 → <strong>만족 / 이익</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- (2) 사회복지조직의 마케팅 -->
+    <div class="subsection" id="w67-1-2">
+      <h3 class="subsection-h">(2) 사회복지조직의 마케팅</h3>
+
+      <!-- 7P 마케팅믹스 -->
+      <h4 class="sub-sub" id="w67-1-2-mix">사회복지조직의 마케팅 믹스 (7P – Cowell, 1984)</h4>
+
+      <div class="p7-grid">
+        <div class="p7-card">
+          <div class="p7-label">① 제품<span class="p7-en">Product</span></div>
+          <div>
+            <div class="p7-col-h">마케팅 믹스 요인</div>
+            제품, 서비스와 직접적으로 연관된 <em>외부적, 내부적 요소</em> 모두 포함<br>
+            <span style="color:var(--muted);font-size:12.5px">· 기능, 품질, 브랜드, 패키징, 서비스, A/S</span>
+          </div>
+          <div>
+            <div class="p7-col-h">사회복지조직에의 적용</div>
+            사회복지조직의 제품은 <strong>복지서비스</strong><br>
+            클라이언트의 욕구에 부합하는 서비스 개발 / 클라이언트의 기대에 부합하는 <em>양질의 서비스</em>
+          </div>
+        </div>
+
+        <div class="p7-card">
+          <div class="p7-label">② 장소<span class="p7-en">Place</span></div>
+          <div>
+            <div class="p7-col-h">마케팅 믹스 요인</div>
+            제품, 서비스가 제공·소비되는 <em>온/오프라인 장소</em><br>
+            <span style="color:var(--muted);font-size:12.5px">· 제품, 서비스 유통 경로도 포함</span>
+          </div>
+          <div>
+            <div class="p7-col-h">사회복지조직에의 적용</div>
+            제품과 달리 <strong>서비스는 생산과 소비가 동일한 시간과 공간에서 이루어짐</strong><br>
+            따라서 입지와 유통의 중요성이 더욱 큼 → <em>높은 접근성 / 짧고 효율적인 유통 경로</em>
+          </div>
+        </div>
+
+        <div class="p7-card">
+          <div class="p7-label">③ 판매촉진활동<span class="p7-en">Promotion</span></div>
+          <div>
+            <div class="p7-col-h">마케팅 믹스 요인</div>
+            홍보, 광고, 이벤트 등<br>
+            <span style="color:var(--muted);font-size:12.5px">광고, 홍보, 제품/서비스가 소비자에게 전달되는 과정에 대한 전략, 기획, 내용, 콘텐츠 등</span>
+          </div>
+          <div>
+            <div class="p7-col-h">사회복지조직에의 적용</div>
+            오늘날 <strong>바우처나 서비스 계약제도 / 사회복지서비스 민영화 등 → 경쟁과 선택</strong><br>
+            지역사회 내 사회복지조직과 서비스를 알리고, 이용을 촉진하는 활동 필요
+          </div>
+        </div>
+
+        <div class="p7-card">
+          <div class="p7-label">④ 가격<span class="p7-en">Price</span></div>
+          <div>
+            <div class="p7-col-h">마케팅 믹스 요인</div>
+            제품과 서비스 이용 시, 소비자가 부담해야 하는 <em>화폐</em><br>
+            <span style="color:var(--muted);font-size:12.5px">생산원가, 유통비용, 판매수수료 등까지 고려</span>
+          </div>
+          <div>
+            <div class="p7-col-h">사회복지조직에의 적용</div>
+            사회복지조직의 목적과 성격 → <strong>누구나 이용 가능해야</strong><br>
+            가격과 상관 없이 <em>충실한 서비스를 희망하는 클라이언트를 위한 차별화 전략</em>도 필요
+          </div>
+        </div>
+
+        <div class="p7-card">
+          <div class="p7-label">⑤ 사람<span class="p7-en">People</span></div>
+          <div>
+            <div class="p7-col-h">마케팅 믹스 요인</div>
+            제품과 소비자 인식에 영향을 주는 <em>모든 사람</em><br>
+            <span style="color:var(--muted);font-size:12.5px">소비자 뿐 아니라 소비자의 지인, 종사자, 다른 소비자 등 다양한 사람 포함</span>
+          </div>
+          <div>
+            <div class="p7-col-h">사회복지조직에의 적용</div>
+            <strong>휴먼서비스로, 사람의 중요성이 더욱 큼</strong><br>
+            · 인적자원관리 — 선발, 동기부여, 사기진작, 교육 및 훈련 등<br>
+            · 다양한 사람 — 클라이언트, 클라이언트 주변인, 후원자, 봉사자, 협력기관 담당자 등
+          </div>
+        </div>
+
+        <div class="p7-card">
+          <div class="p7-label">⑥ 프로세스<span class="p7-en">Process</span></div>
+          <div>
+            <div class="p7-col-h">마케팅 믹스 요인</div>
+            제품/서비스 <em>생산에서부터 고객 전달까지의 전 과정</em><br>
+            <span style="color:var(--muted);font-size:12.5px">제품/서비스 전달 과정 자체가 결국 상품의 품질 및 소비자 만족 결정</span>
+          </div>
+          <div>
+            <div class="p7-col-h">사회복지조직에의 적용</div>
+            사회복지서비스 <strong>개발, 실행, 점검 및 평가</strong>의 전 과정<br>
+            사회복지서비스 전달 과정 및 경로 (<em>핵심: 사회복지사</em>)
+          </div>
+        </div>
+
+        <div class="p7-card">
+          <div class="p7-label">⑦ 물리적 증거<span class="p7-en">Physical<br>evidence</span></div>
+          <div>
+            <div class="p7-col-h">마케팅 믹스 요인</div>
+            제품 또는 서비스가 소비자와 커뮤니케이션을 하기 위한 <em>모든 물리적 요소</em>
+            <ul class="dash" style="margin-top:4px">
+              <li><strong>디자인 요소</strong> – 공간 구성과 장식, 로고 등</li>
+              <li><strong>환경 요소</strong> – 음악, 온도, 향기, 조명 등</li>
+              <li><strong>사회적 요소</strong> – 청결, 종업원 유니폼 등</li>
+            </ul>
+          </div>
+          <div>
+            <div class="p7-col-h">사회복지조직에의 적용</div>
+            · <strong>사회복지기관/시설 환경</strong><br>
+            · 사회복지사 복장, 태도 등
+          </div>
+        </div>
+      </div>
+
+      <div class="callout note">
+        <div class="callout-title">※ Fine(1992)의 다른 7P</div>
+        <strong>4P + Producer, Purchaser, Probing의 7P로 제시</strong>
+        <ul class="clean" style="margin-top:6px">
+          <li><strong>Producer (생산자):</strong> 사회복지기관</li>
+          <li><strong>Purchaser (구매자):</strong> 클라이언트 / 후원자</li>
+          <li><strong>Probing (조사):</strong> 지역사회 환경 조사, 사회복지 관련 실태 조사, 욕구 조사 등</li>
+        </ul>
+      </div>
+
+      <div class="exam-tip">
+        7P 두 가지 버전 구분 필수:<br>
+        · <strong>Cowell(1984) 7P:</strong> Product · Place · Promotion · Price · People · Process · Physical evidence<br>
+        · <strong>Fine(1992) 7P:</strong> 4P(Product, Place, Promotion, Price) + <em>Producer · Purchaser · Probing</em>
+      </div>
+
+      <!-- 마케팅 활동과정 -->
+      <h4 class="sub-sub" id="w67-1-2-proc">사회복지조직의 마케팅 활동 과정 (7단계)</h4>
+
+      <div class="mk-process">
+        <div class="mp-node">
+          <div class="mpn">STEP 01</div>
+          <div class="mph">기회분석</div>
+          <div class="mpb">환경분석<br>· 외부환경<br>· 내부환경<br>(SWOT 분석)<br>기회발견·분석</div>
+        </div>
+        <div class="mp-node">
+          <div class="mpn">STEP 02</div>
+          <div class="mph">시장조사</div>
+          <div class="mpb">잠재적 소비자 및 욕구 발견<br>· 잠재적 이용자<br>· 잠재적 후원자<br>· 욕구와 수요</div>
+        </div>
+        <div class="mp-node">
+          <div class="mpn">STEP 03</div>
+          <div class="mph">목표설정</div>
+          <div class="mpb">기관 정체성<br>· 기관 목적/사명<br>목표 설정<br>· 사업/프로그램<br>· 모금</div>
+        </div>
+        <div class="mp-node">
+          <div class="mpn">STEP 04</div>
+          <div class="mph">STP 전략</div>
+          <div class="mpb">시장 세분화<br>(Segmentation)<br>표적시장<br>(Targeting)<br>포지셔닝<br>(Positioning)</div>
+        </div>
+        <div class="mp-node">
+          <div class="mpn">STEP 05</div>
+          <div class="mph">서비스 설계</div>
+          <div class="mpb">서비스 및<br>프로그램 개발<br>· 복지서비스<br>· 후원자/기부자<br>  개발과 관리</div>
+        </div>
+        <div class="mp-node">
+          <div class="mpn">STEP 06</div>
+          <div class="mph">마케팅 계획</div>
+          <div class="mpb">마케팅 계획<br>· 마케팅 목표<br>· 전략과 도구<br>마케팅 기법<br>· DM, CRM<br>· 기업(공익)연계<br>· 인터넷, SNS</div>
+        </div>
+        <div class="mp-node">
+          <div class="mpn">STEP 07</div>
+          <div class="mph">실행·관리·평가</div>
+          <div class="mpb">마케팅 실행<br>점검, 관리, 평가<br>· 실행 관리<br>· 이용자/기부자 관리<br>· 평가, 환류</div>
+        </div>
+      </div>
+
+      <!-- SWOT 분석 -->
+      <h4 class="sub-sub" id="w67-1-2-swot">※ SWOT 분석</h4>
+
+      <div class="swot-matrix">
+        <div class="swot-hdr"></div>
+        <div class="swot-hdr">Helpful<br><span style="font-weight:400;font-size:10.5px">to achieving the objective</span></div>
+        <div class="swot-hdr">Harmful<br><span style="font-weight:400;font-size:10.5px">to achieving the objective</span></div>
+
+        <div class="swot-side">Internal origin<br>(attributes of the organization)</div>
+        <div class="swot-cell swot-s">
+          <span class="sw-tag">INTERNAL · HELPFUL</span>
+          <span class="sw-big">S</span>
+          <strong>Strengths</strong> · 강점
+        </div>
+        <div class="swot-cell swot-w">
+          <span class="sw-tag">INTERNAL · HARMFUL</span>
+          <span class="sw-big">W</span>
+          <strong>Weaknesses</strong> · 약점
+        </div>
+
+        <div class="swot-side">External origin<br>(attributes of the environment)</div>
+        <div class="swot-cell swot-o">
+          <span class="sw-tag">EXTERNAL · HELPFUL</span>
+          <span class="sw-big">O</span>
+          <strong>Opportunities</strong> · 기회
+        </div>
+        <div class="swot-cell swot-t">
+          <span class="sw-tag">EXTERNAL · HARMFUL</span>
+          <span class="sw-big">T</span>
+          <strong>Threats</strong> · 위협
+        </div>
+      </div>
+
+      <div class="callout ex">
+        <div class="callout-title">적용 예시 · 파주시 문산종합사회복지관 SWOT 분석</div>
+        <div class="tbl-wrap" style="margin-top:6px">
+          <table>
+            <thead><tr><th style="width:22%">구분</th><th>내용</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>강점요인 (S)</strong></td>
+                <td>
+                  <ul>
+                    <li>파주시에 유일한 종합사회복지관으로서 관에서 진행되는 사업에 집중할 수 있다</li>
+                    <li>민관 협력사업의 소통이 원활히 이뤄진다</li>
+                    <li>다양한 지역사회 네트워크를 형성할 수 있다</li>
+                  </ul>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>약점요인 (W)</strong></td>
+                <td>
+                  <ul>
+                    <li>다양한 민원이 발생할 수 있다</li>
+                    <li>복지관이 위치한 지역 중심으로 서비스가 집중될 수 있다</li>
+                    <li>함께하는 복지관이 없어 단편적인 사업으로 빠질 수 있다</li>
+                    <li>종합사회복지관의 역할보다는 노인사업 중심으로 갈 수 있다</li>
+                    <li>전문가 인재를 양성에 어려움 점이 있다</li>
+                  </ul>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>기회요인 (O)</strong></td>
+                <td>
+                  <ul>
+                    <li>다양한 프로그램을 진행할 수 있는 기회가 있다</li>
+                    <li>모델화할 수 있는 기회가 된다</li>
+                    <li>파주시민의 복지사업을 만들 수 있다</li>
+                    <li>지역사회 네트워크의 중심 역할을 할 수 있다</li>
+                    <li>민관 협력사업의 중심이 된다</li>
+                    <li>사회복지 전문가의 위상을 확립할 수 있다</li>
+                  </ul>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>위협요인 (T)</strong></td>
+                <td>
+                  <ul>
+                    <li>관에서 진행되는 사회복지 서비스의 집중되어 사회복지사의 업무량이 많아 질적보다는 양적으로 평가가 이뤄질 수 있다</li>
+                    <li>사회복지 전문가 인재 양성이 어렵다</li>
+                  </ul>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="callout ex">
+        <div class="callout-title">적용 예시 · 노인복지관 경영컨설팅 SWOT (경기복지재단)</div>
+        <div class="tbl-wrap" style="margin-top:6px">
+          <table>
+            <thead><tr><th style="width:50%" class="left-h">Helpful</th><th class="right-h">Harmful</th></tr></thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>S (강점)</strong>
+                  <ul>
+                    <li>법인의 지원, 대형법인</li>
+                    <li>안정된 사업운영</li>
+                    <li>후원금 및 물품 모금</li>
+                    <li>직원들 간의 친밀한 관계</li>
+                    <li>최신 의료기구·기계 도입</li>
+                    <li>회원관리 전산화 및 국가복지정보시스템 활용</li>
+                  </ul>
+                </td>
+                <td>
+                  <strong>W (약점)</strong>
+                  <ul>
+                    <li>미션과 비전의 부재/미공유</li>
+                    <li>신설기관 대비 낙후된 시설</li>
+                    <li>부족한 인력, 정원</li>
+                    <li>사회복지사 부족</li>
+                    <li>행정업무의 과다</li>
+                    <li>초과근무에 대한 보상체계 미흡</li>
+                  </ul>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>O (기회)</strong>
+                  <ul>
+                    <li>사회복지관련 시조례 제정(준비 중)</li>
+                    <li>후원금 소득공제 100%</li>
+                    <li>학생 자원봉사 프로그램</li>
+                    <li>노인일자리 및 고용정책 확대</li>
+                    <li>후원인식, 후원문화(후원공제) 확산</li>
+                    <li>복지재단의 경영컨설팅 지원</li>
+                  </ul>
+                </td>
+                <td>
+                  <strong>T (위협)</strong>
+                  <ul>
+                    <li>장기요양보험 시행</li>
+                    <li>복지포퓰리즘 정치, 정책</li>
+                    <li>노인세대의 양극화 심화</li>
+                    <li>경로우대사상의 퇴화</li>
+                    <li>총괄예산 편성(포괄보조금)</li>
+                    <li>시의 재정자립도 열악</li>
+                  </ul>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- STP 전략 -->
+      <h4 class="sub-sub" id="w67-1-2-stp">※ STP 전략</h4>
+
+      <div class="stp-flow">
+        <div class="stp-card">
+          <div class="stp-num">STEP 01</div>
+          <div class="stp-h">세분화</div>
+          <div class="stp-en">Segmentation</div>
+          <div class="stp-body">
+            지리적 / 인구통계적 / 사회심리적 기준 등
+          </div>
+        </div>
+        <div class="stp-card">
+          <div class="stp-num">STEP 02</div>
+          <div class="stp-h">목표대상 선정</div>
+          <div class="stp-en">Targeting</div>
+          <div class="stp-body">
+            세분화 및 분석을 통해 <em>목표대상 선정</em>
+          </div>
+        </div>
+        <div class="stp-card">
+          <div class="stp-num">STEP 03</div>
+          <div class="stp-h">포지셔닝</div>
+          <div class="stp-en">Positioning</div>
+          <div class="stp-body">
+            목표대상의 특징과 욕구 파악 / 관련 복지공급, 자원 분석 → <em>우리의 포지셔닝</em>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout ex">
+        <div class="callout-title">적용 예시 · 동작구 내 새로운 사회복지단체 설립 or 새로운 서비스 시작</div>
+        <ul class="clean">
+          <li><strong>Segmentation (세분화):</strong>
+            <ul class="dash">
+              <li><strong>지리적:</strong> 동작구 전체 or OO권역(동) or 서울시 전체?</li>
+              <li><strong>인구통계적:</strong> 성별, 연령, 소득수준, 교육수준, 가족사항 등</li>
+              <li><strong>사회심리적:</strong> 라이프스타일, 어려움/욕구, 추구하는 이익(편익) 등</li>
+            </ul>
+          </li>
+          <li><strong>Targeting (목표대상 선정):</strong> 노량진 권역의 <em>청년 1인 가구</em> / 심리정서 문제(우울, 불안, 외로움 등)</li>
+          <li><strong>Positioning (포지셔닝):</strong> 목표대상의 특징과 욕구 파악 / 관련 복지공급, 자원 분석 → 우리의 포지셔닝</li>
+        </ul>
+      </div>
+
+      <div class="exam-tip">
+        STP 순서 암기 — <strong>① Segmentation(세분화) → ② Targeting(목표대상 선정) → ③ Positioning(포지셔닝)</strong>.<br>
+        세분화 기준 3가지(<em>지리적 · 인구통계적 · 사회심리적</em>)도 자주 출제.
+      </div>
+    </div>
+
+    <!-- (3) 주요 마케팅 기법 – 모금을 중심으로 -->
+    <div class="subsection" id="w67-1-3">
+      <h3 class="subsection-h">(3) 주요 마케팅 기법 — 모금을 중심으로</h3>
+
+      <!-- ① 다이렉트 마케팅 -->
+      <h4 class="sub-sub" id="w67-1-3-dm">(1) 다이렉트 마케팅 (Direct Marketing)</h4>
+
+      <ul class="clean">
+        <li>유통과정을 거치지 않고 소비자와 직접 소통, 관계를 구축하는 마케팅 기법</li>
+        <li>(ex) 우편물(이메일), 전화 등</li>
+      </ul>
+      <div style="color:var(--muted);font-size:13px;margin-top:-4px">자료: 월드비전 2024 사업보고서</div>
+
+      <!-- ② CRM 마케팅 -->
+      <h4 class="sub-sub" id="w67-1-3-crm">(2) 고객관계관리 마케팅 (CRM Marketing)</h4>
+
+      <ul class="clean">
+        <li>기부자와의 관계를 적극적으로 관리해 나가는 마케팅 기법<br>→ 이를 통해 후원/기부 유지, 나아가 증액 등을 유도</li>
+        <li>(ex) 후원 여정 관리, 개인화된 소통(감사 메시지, 기념일 축하 등), 비전 트립, 일반인/학생 홍보대사 등</li>
+      </ul>
+      <div style="color:var(--muted);font-size:13px;margin-top:-4px">자료: 컴패션 비전트립</div>
+
+      <!-- ③ 공익연계 마케팅 -->
+      <h4 class="sub-sub" id="w67-1-3-cause">(3) 공익연계 마케팅 (Cause-related Marketing)</h4>
+
+      <ul class="clean">
+        <li>기업이 경영활동과 사회적 활동을 연계하여 실시하는 마케팅</li>
+        <li>1984년 미국 아메리칸 익스프레스 / 자유의 여신상 복원
+          <ul class="dash">
+            <li>카드를 사용할 때마다 1센트, 신규 가입할 때마다 1달러 기부</li>
+          </ul>
+        </li>
+        <li>RED 캠페인 / AIDS 퇴치
+          <ul class="dash">
+            <li>8억 달러 모금, 3억 5천만 명의 생명을 살림</li>
+          </ul>
+        </li>
+      </ul>
+      <div style="color:var(--muted);font-size:13px;margin-top:-4px">자료: (RED) 캠페인 홈페이지 https://www.red.org/</div>
+
+      <!-- ④ 이벤트 마케팅 -->
+      <h4 class="sub-sub" id="w67-1-3-event">(4) 이벤트 마케팅 (Event Marketing)</h4>
+
+      <ul class="clean">
+        <li>다양한 행사를 통해 기관을 알리고 후원자를 발굴, 모금</li>
+        <li>(ex) 공연, 마라톤, 그 외 다양한 행사</li>
+      </ul>
+      <div style="color:var(--muted);font-size:13px;margin-top:-4px">자료: 옥스팜 트레일워커 홈페이지 (https://www.oxfamtrailwalker.or.kr/ko/)</div>
+
+      <!-- ⑤ 사회 마케팅 -->
+      <h4 class="sub-sub" id="w67-1-3-social">(5) 사회 마케팅 (Social Marketing)</h4>
+
+      <ul class="clean">
+        <li>주요 사회이슈에 관한 옹호(advocacy)</li>
+        <li>대중의 관심과 참여 촉구, 사회문제 해결 목적</li>
+        <li>(ex) 신생아 살리기 캠페인 (모자뜨기)
+          <ul class="dash">
+            <li>캠페인과 함께한 2,211일, 모자 전달·사업 국가 14개국</li>
+            <li>총 전달 모자 2,251,056개 / 모자뜨기 참여자 990,092명</li>
+            <li>모자뜨기 참여 단체 11,656곳 / 전달된 모자 무게 90,042kg</li>
+            <li>모자를 나란히 연결하면 292,132km</li>
+          </ul>
+        </li>
+      </ul>
+      <div style="color:var(--muted);font-size:13px;margin-top:-4px">자료: 세이브더칠드런 홈페이지 (www.sc.or.kr)</div>
+
+    </div>
+  </section>
+
+  <!-- ===== 2. 사회복지조직의 재정관리 ===== -->
+  <section class="section" id="w67-2">
+    <div class="section-h">
+      <span class="section-num">2</span>
+      <h2 class="section-title">사회복지조직의 재정관리</h2>
+    </div>
+
+    <!-- (1) 재정관리 개요 -->
+    <div class="subsection" id="w67-2-1">
+      <h3 class="subsection-h">(1) 재정관리 개요 — 개념 및 필요성</h3>
+
+      <ul class="clean">
+        <li><strong>재정관리:</strong> 경영목적을 실현하기 위해서 재산이나 채무, 수입, 지출 등을 통제하고 활용하는 과정</li>
+        <li>사회복지조직의 공익성 및 책무성을 고려할 때, 재정관리의 중요성과 필요성 더욱 큼</li>
+        <li>「사회복지법인 및 사회복지시설 재무·회계 규칙」 적용
+          <ul class="dash">
+            <li>예산과 결산</li>
+            <li>회계</li>
+            <li>물품</li>
+            <li>후원금 관리</li>
+            <li>감사 실시</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <!-- (2) 예산 수립 -->
+    <div class="subsection" id="w67-2-2">
+      <h3 class="subsection-h">(2) 예산 수립</h3>
+
+      <ul class="clean">
+        <li><strong>예산(Budget):</strong> 일정 기간에 있어서의 수입·지출의 예정적 계산</li>
+        <li><strong>예산의 기능</strong>
+          <ul class="dash">
+            <li>(1) 통제 기능 – 계획된 목적 이외에는 사용할 수 없도록, 계획된 목적으로만 예산을 사용하도록 통제</li>
+            <li>(2) 관리 기능 – 집행 과정에서 효율적으로 목표 달성</li>
+            <li>(3) 기획 기능 – 예산 수립을 통해 장기적, 단기적 계획 설계</li>
+          </ul>
+        </li>
+        <li>→ 과거에는 통제 기능이 강조되었으나, 최근에는 관리 및 기획 기능이 강조</li>
+      </ul>
+
+    </div>
+
+    <!-- (3) 예산 수립 과정 -->
+    <div class="subsection" id="w67-2-3">
+      <h3 class="subsection-h">(3) 사회복지기관의 예산 수립 과정</h3>
+
+      <div class="step-flow">
+        <div class="step">
+          <div class="s-num">STEP 01</div>
+          <div class="s-lbl">예산편성 지침</div>
+        </div>
+        <div class="step">
+          <div class="s-num">STEP 02</div>
+          <div class="s-lbl">예산 편성</div>
+        </div>
+        <div class="step">
+          <div class="s-num">STEP 03</div>
+          <div class="s-lbl">운영위원회 보고</div>
+        </div>
+        <div class="step">
+          <div class="s-num">STEP 04</div>
+          <div class="s-lbl">이사회 의결</div>
+        </div>
+        <div class="step">
+          <div class="s-num">STEP 05</div>
+          <div class="s-lbl">정부 제출/공고</div>
+        </div>
+      </div>
+
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:18%">단계</th>
+              <th>주요 내용</th>
+              <th style="width:22%">주체</th>
+              <th style="width:18%">일정</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>① 예산편성 지침</strong></td>
+              <td>시·군·구에서 법인 또는 시설에 특히 필요하다고 인정하는 사항에 관해 <em>예산편성지침 통보 가능</em></td>
+              <td>법인 또는 시설 소재지 관할 시장·군수·구청장</td>
+              <td>회계연도 개시 <em>2개월 전</em>까지</td>
+            </tr>
+            <tr>
+              <td><strong>② 예산 편성</strong></td>
+              <td>법인은 법인과 법인 산하 시설의 <em>예산편성지침 결정</em></td>
+              <td>법인 대표이사</td>
+              <td>회계연도 개시 <em>1개월 전</em>까지</td>
+            </tr>
+            <tr>
+              <td><strong>② 예산 편성</strong></td>
+              <td>회계별 예산(<em>법인회계, 시설회계, 수익사업회계</em>) 편성</td>
+              <td>법인 대표이사 및 시설의 장</td>
+              <td>회계연도 개시 전까지</td>
+            </tr>
+            <tr>
+              <td><strong>③ 운영위원회 보고</strong></td>
+              <td>시설회계 예산안에 대한 <em>시설 운영위원회 보고</em><br>
+                ※ 법인이 설치·운영하는 시설의 경우에도 시설회계는 법인 이사회 의결 전 시설 운영위원회에 보고 필요<br>
+                ※ 법인회계 및 수익사업회계에 대해서는 불필요</td>
+              <td>시설의 장</td>
+              <td>예산안 편성 완료 시</td>
+            </tr>
+            <tr>
+              <td><strong>④ 이사회 의결</strong></td>
+              <td>법인의 회계별 예산(법인회계, 시설회계, 수익사업회계)안에 대한 <em>이사회 의결</em>, <strong>예산안 확정</strong><br>
+                ※ 법인이 설치·운영하는 시설의 시설회계도 포함<br>
+                ※ 법인이 아닌 경우에는 시설 운영위원회 보고로 예산안이 확정됨</td>
+              <td>법인 이사회</td>
+              <td>예산안 편성 완료 시</td>
+            </tr>
+            <tr>
+              <td><strong>⑤ 정부 제출</strong></td>
+              <td>확정된 예산안을 <em>시장·군수·구청장에게 제출</em><br>
+                ※ 법인은 법인의 회계별 예산(법인회계, 시설회계, 수익사업회계)을 법인 소재지를 관할하는 시장·군수·구청장에게 제출, 시설의 장(법인이 운영하는 시설도 포함)은 해당 시설의 시설회계를 시설 소재지 관할 시장·군수·구청장에게 제출</td>
+              <td>법인 대표이사 및 시설의 장</td>
+              <td>회계연도 개시 <em>5일 전</em>까지</td>
+            </tr>
+            <tr>
+              <td><strong>⑤ 공고</strong></td>
+              <td>법인과 시설의 회계별 세입·세출 명세서를 시·군·구, 법인, 시설의 게시판과 인터넷 홈페이지에 <em>20일 이상 공고</em><br>
+                ※ 「사회복지사업법」 제6조의2제2항에 따른 정보시스템에 게재하거나 「영유아보육법」 제49조의2제2항에 따른 공시로 갈음 가능</td>
+              <td>시장·군수·구청장, 법인 대표이사, 시설의 장</td>
+              <td>예산안 제출 <em>20일 이내</em></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="color:var(--muted);font-size:13px;margin-top:-6px">참고: 보건복지부(2026). 2026 사회복지법인 관리 안내.</div>
+    </div>
+
+    <!-- (4) 예산 구성 -->
+    <div class="subsection" id="w67-2-4">
+      <h3 class="subsection-h">(4) 사회복지기관의 예산 구성</h3>
+
+      <ul class="clean">
+        <li><strong>예산 = 수입(세입) + 지출(세출)</strong></li>
+      </ul>
+
+      <div class="tbl-wrap">
+        <table class="compare-tbl">
+          <thead>
+            <tr>
+              <th class="left-h">수입 (세입)</th>
+              <th class="right-h">지출 (세출)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <ul>
+                  <li><strong>보조금</strong> — 정부와 지자체, 기업</li>
+                  <li><strong>법인 부담금</strong> — 법인 전입금</li>
+                  <li><strong>후원금</strong> — 지정후원금, 비지정후원금</li>
+                  <li><strong>자체 수입금</strong> — 프로그램 참가비 등</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><strong>사무비</strong> — 인건비, 업무추진비, 운영비 등</li>
+                  <li><strong>재산조성비</strong> — 시설비</li>
+                  <li><strong>사업비</strong> — 사업별(서비스 제공, 사례관리 등)</li>
+                  <li><strong>잡지출</strong></li>
+                  <li><strong>예비비 / 차년도 이월금</strong> 등</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ※ 세입·세출 결산 예시 -->
+    <div class="subsection" id="w67-2-5">
+      <h3 class="subsection-h">※ 세입·세출 결산 예시 — 동작종합사회복지관 2024년 공고</h3>
+
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>관 (상위)</th>
+              <th>항 (세부)</th>
+              <th>2024 예산(A)</th>
+              <th>2024 결산(B)</th>
+              <th>증감(A−B)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="2" style="background:#faf2e3"><strong>세입 총계</strong></td>
+              <td><strong>1,939,114</strong></td>
+              <td><strong>1,928,035</strong></td>
+              <td><strong>11,079</strong></td>
+            </tr>
+            <tr><td><strong>사업수입금</strong></td><td>사업수입금</td><td>28,126</td><td>25,837</td><td>2,289</td></tr>
+            <tr><td><strong>보조금</strong></td><td>보조금</td><td>1,550,078</td><td>1,549,917</td><td>161</td></tr>
+            <tr style="background:#f7f2e6"><td><strong>후원금</strong></td><td><em>(소계)</em></td><td><strong>174,268</strong></td><td><strong>168,283</strong></td><td><strong>5,985</strong></td></tr>
+            <tr><td></td><td>지정후원금</td><td>153,968</td><td>147,384</td><td>6,584</td></tr>
+            <tr><td></td><td>비지정후원금</td><td>20,300</td><td>20,899</td><td>−599</td></tr>
+            <tr style="background:#f7f2e6"><td><strong>전입금</strong></td><td><em>(소계)</em></td><td><strong>57,321</strong></td><td><strong>55,520</strong></td><td><strong>1,801</strong></td></tr>
+            <tr><td></td><td>법인전입금</td><td>43,150</td><td>43,150</td><td>0</td></tr>
+            <tr><td></td><td>법인전입후원금</td><td>14,171</td><td>12,370</td><td>1,801</td></tr>
+            <tr><td><strong>이월금</strong></td><td>전년도 이월금</td><td>102,031</td><td>102,031</td><td>0</td></tr>
+            <tr><td><strong>잡수입</strong></td><td>잡수입</td><td>27,290</td><td>26,447</td><td>843</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>관 (상위)</th>
+              <th>항 (세부)</th>
+              <th>2024 예산(A)</th>
+              <th>2024 결산(B)</th>
+              <th>증감(A−B)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="2" style="background:#faf2e3"><strong>세출 총계</strong></td>
+              <td><strong>1,939,114</strong></td>
+              <td><strong>1,928,035</strong></td>
+              <td><strong>11,079</strong></td>
+            </tr>
+            <tr style="background:#f7f2e6"><td><strong>사무비</strong></td><td><em>(소계)</em></td><td><strong>1,154,316</strong></td><td><strong>1,142,309</strong></td><td><strong>12,007</strong></td></tr>
+            <tr><td></td><td>인건비</td><td>1,025,225</td><td>1,020,382</td><td>4,843</td></tr>
+            <tr><td></td><td>업무추진비</td><td>11,450</td><td>9,908</td><td>1,542</td></tr>
+            <tr><td></td><td>운영비</td><td>117,641</td><td>112,019</td><td>5,622</td></tr>
+            <tr><td><strong>재산조성비</strong></td><td>시설비</td><td>53,430</td><td>48,638</td><td>4,792</td></tr>
+            <tr style="background:#f7f2e6"><td><strong>사업비</strong></td><td><em>(소계)</em></td><td><strong>596,600</strong></td><td><strong>563,951</strong></td><td><strong>32,649</strong></td></tr>
+            <tr><td></td><td>사례관리 사업비</td><td>137,413</td><td>123,538</td><td>13,875</td></tr>
+            <tr><td></td><td>지역조직 사업비</td><td>327,801</td><td>315,610</td><td>12,191</td></tr>
+            <tr><td></td><td>서비스제공 사업비</td><td>131,386</td><td>124,803</td><td>6,583</td></tr>
+            <tr><td><strong>잡지출</strong></td><td>잡지출</td><td>25,240</td><td>24,429</td><td>811</td></tr>
+            <tr style="background:#f7f2e6"><td><strong>예비비 및 기타</strong></td><td><em>(소계)</em></td><td><strong>109,528</strong></td><td><strong>148,708</strong></td><td><strong>−39,180</strong></td></tr>
+            <tr><td></td><td>예비비</td><td>39,528</td><td>0</td><td>39,528</td></tr>
+            <tr><td></td><td>차년도 이월금</td><td>0</td><td>82,192</td><td>−82,192</td></tr>
+            <tr><td></td><td>반환금</td><td>70,000</td><td>66,516</td><td>3,484</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="color:var(--muted);font-size:13px;margin-top:-6px">자료: 동작종합사회복지관장, 2025. 3. 21. 공고</div>
+    </div>
+
+    <!-- (5) 사회복지예산 수립 이론 -->
+    <div class="subsection" id="w67-2-6">
+      <h3 class="subsection-h">(5) 사회복지예산 수립 이론</h3>
+
+      <!-- ① 품목별 예산 -->
+      <h4 class="sub-sub" id="w67-2-6-a">(1) 품목별 예산 — 투입 중심 예산</h4>
+
+      <ul class="clean">
+        <li>세부 사업(품목)을 중심으로 예산을 할당하는 방식</li>
+        <li>다양한 수입과 지출 목록 명시 / 각 목록마다 예상되는 돈의 양 명시</li>
+      </ul>
+
+      <ul class="clean">
+        <li>사용하기 간편하고 단순 / 예산 항목별로 지출이 정리되어 회계에 유리</li>
+        <li>지출 근거가 명확하여 예산 통제에 효과적</li>
+      </ul>
+
+      <ul class="clean">
+        <li>전년도 예산을 기준으로 하므로 예산 증감의 신축성이 없고 비탄력적</li>
+        <li>예산 편성 근거에 대한 정보가 불충분하여 책임성 확보 어려움</li>
+        <li>사업의 목표나 내용, 성과 연계 부족 / 효율성이 무시됨</li>
+      </ul>
+
+      <div style="color:var(--muted);font-size:13px;margin-top:-6px">참고: 주교재 268쪽.</div>
+
+      <!-- ② 성과주의 예산 -->
+      <h4 class="sub-sub" id="w67-2-6-b">(2) 성과주의 예산 — 과정 중심 예산</h4>
+
+      <ul class="clean">
+        <li>활동을 기능별, 사업별로 구분한 후 세부 사업으로 나눔</li>
+        <li>세부 사업별로 사업단위원가 × 업무량으로 예산을 측정</li>
+      </ul>
+
+      <ul class="clean">
+        <li>단위비용을 계산하므로 합리적 자금 배분 가능</li>
+        <li>프로그램 목표와 운영에 대한 모니터링 가능 / 실적 평가 용이</li>
+        <li>사업의 효율성 강조 / 예산 집행에 신축성 부여</li>
+      </ul>
+
+      <ul class="clean">
+        <li>예산 통제가 어려움 / 직접비와 간접비 계산 어려움</li>
+        <li>단위비용 책정 어려움</li>
+      </ul>
+
+      <div style="color:var(--muted);font-size:13px;margin-top:-6px">참고: 주교재 269쪽.</div>
+
+      <!-- 품목별 vs 성과주의 비교 예시 -->
+      <h4 class="sub-sub">품목별 예산 vs. 성과주의 예산 — 개인 가계부 적용 예시</h4>
+
+      <div class="tbl-wrap">
+        <table class="compare-tbl">
+          <thead>
+            <tr>
+              <th class="left-h">품목별 예산</th>
+              <th class="right-h">성과주의 예산</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong>수입 총계 720,000원</strong>
+                <ul>
+                  <li>1. 아르바이트 — 720,000</li>
+                </ul>
+                <strong>지출 총계 720,000원</strong>
+                <ul>
+                  <li>1. 헌금 — 122,000</li>
+                  <li>2. 기부금 — 50,000</li>
+                  <li>3. 식비 — 200,000</li>
+                  <li>4. 교통비 — 50,000</li>
+                  <li>…</li>
+                </ul>
+              </td>
+              <td>
+                <strong>수입 총계 720,000원</strong>
+                <ul>
+                  <li>1. 아르바이트: <em>10,000 × 6시간 × 주 3회 × 4주</em> = 720,000</li>
+                </ul>
+                <strong>지출 총계 720,000원</strong>
+                <ul>
+                  <li>1. 헌금: 십일조 72,000 + 주정 10,000×4주 + 선교 10,000 = <strong>122,000</strong></li>
+                  <li>2. 기부금: A단체 정기후원 30,000 + B단체 정기후원 20,000 = <strong>50,000</strong></li>
+                  <li>3. 식비:<br>
+                    · 외식: 10,000 × 주3회 × 4주 = 120,000<br>
+                    · 커피: 5,000 × 주3회 × 4주 = 60,000<br>
+                    · 기타(과자 등): 5,000 × 주1회 × 4주 = 20,000<br>
+                    = <strong>200,000</strong>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- ③ 기획 예산 -->
+      <h4 class="sub-sub" id="w67-2-6-c">(3) 기획 예산 — 산출 중심 예산</h4>
+
+      <ul class="clean">
+        <li>목표달성을 위한 장기적 기본 계획을 수립</li>
+        <li>장기 계획 실행을 위한 사업별, 연차별 예산 편성</li>
+      </ul>
+
+      <ul class="clean">
+        <li>효과성과 목표 강조</li>
+        <li>의사결정에서 주관적 편견을 배제하고 객관적, 합리적 판단</li>
+        <li>기획과 예산이 결합되어 조직 운영의 통합성 확보</li>
+      </ul>
+
+      <ul class="clean">
+        <li>실제 현장에서는 목표 설정 어려움</li>
+        <li>품목, 단위원가 등이 제시되지 않음 / 과정 무시</li>
+      </ul>
+
+      <div style="color:var(--muted);font-size:13px;margin-top:-6px">참고: 주교재 271쪽.</div>
+
+      <!-- ④ 영기준 예산 -->
+      <h4 class="sub-sub" id="w67-2-6-d">(4) 영기준 예산 — 우선순위 예산</h4>
+
+      <ul class="clean">
+        <li>전년도 예산을 고려하지 않고 계속 사업 실시, 신규 사업 도입의 정당성을 매년 검토, 우선순위를 선정</li>
+      </ul>
+
+      <ul class="clean">
+        <li>관례적 예산 책정에서 탈피하여 예산 절약, 사업 쇄신에 기여</li>
+        <li>자원의 합리적 배분 가능</li>
+        <li>프로그램의 효과성, 효율성에 기여</li>
+      </ul>
+
+      <ul class="clean">
+        <li>예산 편성을 위한 전문성이 상당히 요구됨</li>
+        <li>우선순위 결정 과정에서 정치적, 심리적 요인이 무시됨</li>
+        <li>장기 계획에 의한 사업 수행 어려움</li>
+      </ul>
+    </div>
+
+    <!-- (6) 예산 집행 -->
+    <div class="subsection" id="w67-2-7">
+      <h3 class="subsection-h">(6) 예산 집행</h3>
+
+      <ul class="clean">
+        <li><strong>예산 집행:</strong> 예산을 면밀히 편성 &amp; 편성한 대로 행해지고 있는지 확인하고 필요에 따라 지도, 조정하는 일 (예산 통제)</li>
+        <li><strong>로만(R. Lohmann)의 예산통제 원칙</strong>
+          <ul class="dash">
+            <li>개별화 (개별 기관 맞춤) / 강제 (강제적, 명시적 규정) / 예외 (예외 상황 고려, 명시) /</li>
+            <li>보고 (보고 규정) / 개정 (일정 기간 적용 후 개정) / 효율성 (비용과 노력 최소화) /</li>
+            <li>의미 (모든 사람이 쉽게 이해) / 환류 (관련자 의견 환류) / 생산성 (서비스 전달의 효과성, 효율성 목적)</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <!-- (7) 결산 -->
+    <div class="subsection" id="w67-2-8">
+      <h3 class="subsection-h">(7) 결산</h3>
+
+      <ul class="clean">
+        <li><strong>결산:</strong> 한 회계연도 내에 발생한 모든 수입과 지출을 확정적인 계수로 표시하는 절차</li>
+      </ul>
+
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:18%">단계</th>
+              <th>주요 내용</th>
+              <th style="width:22%">주체</th>
+              <th style="width:18%">일정</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>① 결산보고서 작성</strong></td>
+              <td>법인회계와 시설회계의 <em>세입·세출 결산보고서 작성</em></td>
+              <td>법인 대표이사 및 시설의 장</td>
+              <td>출납 완료 시</td>
+            </tr>
+            <tr>
+              <td><strong>② 운영위원회 보고</strong></td>
+              <td>결산 보고서의 <em>시설 운영위원회 보고</em><br>
+                ※ 법인이 설치·운영하는 시설의 경우에도 시설회계는 법인 이사회 의결 전 시설 운영위원회에 보고 필요<br>
+                ※ 법인회계 및 수익사업회계에 대해서는 불필요</td>
+              <td>시설의 장</td>
+              <td>결산보고서 작성 후</td>
+            </tr>
+            <tr>
+              <td><strong>③ 이사회 의결</strong></td>
+              <td>결산 보고서의 <em>법인 이사회 의결</em><br>
+                ※ 법인이 설치·운영하는 시설의 시설회계도 포함<br>
+                ※ 법인이 아닌 경우에는 시설 운영위원회 보고로 결산 보고서 확정</td>
+              <td>법인 대표이사</td>
+              <td>결산보고서 작성 후</td>
+            </tr>
+            <tr>
+              <td><strong>④ 정부 제출</strong></td>
+              <td>확정된 결산 보고서를 <em>시장·군수·구청장에게 제출</em><br>
+                ※ 법인은 법인회계·시설회계·수익사업회계 결산을 법인 소재지 관할 시장·군수·구청장에게 제출, 시설의 장(법인 운영 시설 포함)은 해당 시설의 시설회계 결산을 시설 소재지 관할 시장·군수·구청장에게 제출</td>
+              <td>법인 대표이사 및 시설의 장</td>
+              <td><em>다음 연도 3월 31일</em>까지</td>
+            </tr>
+            <tr>
+              <td><strong>⑤ 공고</strong></td>
+              <td>법인과 시설의 세입·세출 결산서를 시·군·구, 법인, 시설의 게시판과 인터넷 홈페이지에 <em>20일 이상 공고</em><br>
+                ※ 「사회복지사업법」 제6조의2제2항 정보시스템 게재 또는 「영유아보육법」 제49조의2제2항 공시로 갈음 가능</td>
+              <td>시장·군수·구청장, 법인 대표이사, 시설의 장</td>
+              <td>결산보고서 제출 <em>20일 이내</em></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="color:var(--muted);font-size:13px;margin-top:-6px">자료: 보건복지부(2026). 2026 사회복지법인 관리 안내.</div>
+    </div>
+  </section>
+
+  <!-- ===== 3. 회계 ===== -->
+  <section class="section" id="w67-3">
+    <div class="section-h">
+      <span class="section-num">3</span>
+      <h2 class="section-title">회계</h2>
+    </div>
+
+    <!-- (1) 회계의 개념 및 주요 활동 -->
+    <div class="subsection" id="w67-3-1">
+      <h3 class="subsection-h">(1) 회계의 개념 및 주요 활동</h3>
+
+      <ul class="clean">
+        <li><strong>회계:</strong> 금전거래 등 어떤 조직체의 재정적 활동과 수지에 관한 사실 확인과 그 결과를 해석하는 여러 가지 사건들의 관점에서 본 기록과 분류, 요약의 기술</li>
+        <li>크게 <strong>재무회계</strong>와 <strong>관리회계</strong>로 구분
+          <ul class="dash">
+            <li><strong>재무회계:</strong> 정보이용자의 경제적 의사결정에 유용하도록 일정 기간의 수입과 지출 측정보고 (분개 작성, 결산 등)</li>
+            <li><strong>관리회계:</strong> 행정책임자가 행정적 의사결정을 내리는 데 필요하도록 재정관계 자료 정리 (예산의 실행성과 분석 등)</li>
+          </ul>
+        </li>
+        <li><strong>주요 회계 활동</strong>
+          <ul class="dash">
+            <li>기록 업무: 수입과 지출 등을 장부 기록 (현금출납부, 총계정원장, 재산대장, 비품관리대장 등)</li>
+            <li>정리 업무 및 재정보고서 작성: 월별, 분기별 장부 정리 및 재정보고서 작성, 내부와 이사회 보고</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <!-- (2) 회계감사 -->
+    <div class="subsection" id="w67-3-2">
+      <h3 class="subsection-h">(2) 회계감사</h3>
+
+      <ul class="clean">
+        <li><strong>회계감사:</strong> 재정 기록의 정확성 및 표준화된 양식 준수에 대한 점검, 확인 (사회복지법인은 법인과 시설에 대하여 매년 1회 이상 정기감사를 실시, 이사회에 결과 보고)</li>
+        <li>크게 <strong>규정준수 회계감사</strong>와 <strong>운영 회계감사</strong>로 구분
+          <ul class="dash">
+            <li><strong>규정준수 회계감사:</strong> 각종 규칙과 규제들을 잘 준수하고 있는지, 규정된 항목별로 올바르게 사용했는지 확인 (사회복지기관의 공익성, 책임성 확보 목적 BUT 지나칠 경우 형식주의, 관료주의)</li>
+            <li><strong>운영 회계감사:</strong> 사업/프로그램 목표 달성 여부, 사업/프로그램의 효과성과 효율성 등에 관심 (규정준수 회계감사의 한계 보완 BUT 이를 위해서는 성과주의 예산)</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+</section>
+
+
+<!-- ========================================================
+  CLOSING
+========================================================= -->
+<section class="section" style="margin-top:80px;padding-top:40px;border-top:3px double var(--ink)">
+  <div style="text-align:center;padding:40px 20px">
+    <div style="font-family:'Noto Serif KR', serif;font-size:22px;font-weight:700;margin-bottom:8px">시험 Good Luck 🙏</div>
+    <div style="color:var(--muted);font-size:13px;font-family:'JetBrains Mono',monospace;letter-spacing:0.05em">
+      [ 2주차 이론적 기초 · 3주차 기획·성과관리 · 4–5주차 인적자원관리 · 6–7주차 마케팅·재정관리·회계 ]
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+
+</div>
+
+<script>
+// Sidebar nav highlight on scroll
+const navItems = document.querySelectorAll('.nav-item');
+const sections = Array.from(navItems).map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+function updateActive(){
+  const y = window.scrollY + 100;
+  let activeIdx = 0;
+  sections.forEach((sec,i)=>{
+    if(sec && sec.offsetTop <= y) activeIdx = i;
+  });
+  navItems.forEach(n=>n.classList.remove('active'));
+  if(navItems[activeIdx]) navItems[activeIdx].classList.add('active');
+}
+window.addEventListener('scroll', updateActive, {passive:true});
+updateActive();
+
+// Close sidebar on mobile nav click
+navItems.forEach(n=>n.addEventListener('click',()=>{
+  if(window.innerWidth < 1024) document.querySelector('.sidebar').classList.remove('open');
+}));
+</script>
+</body>
+</html>
